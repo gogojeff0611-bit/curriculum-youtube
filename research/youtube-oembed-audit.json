@@ -1,0 +1,1027 @@
+{
+  "method": "YouTube official oEmbed",
+  "results": [
+    {
+      "id": "_xd3ZNdCt5c",
+      "url": "https://www.youtube.com/watch?v=_xd3ZNdCt5c",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D_xd3ZNdCt5c&format=json",
+      "checkedAt": "2026-12-02T11:36:45.333Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六上 單元1 4 例題1 質數、合數和1",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/_xd3ZNdCt5c/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "--r7Q_D8Emg",
+      "url": "https://www.youtube.com/watch?v=--r7Q_D8Emg",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D--r7Q_D8Emg&format=json",
+      "checkedAt": "2026-12-02T11:36:45.657Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "《新科學探險隊》「宇宙的神秘機械AI?!」太陽系列EP4：太陽軌跡│LIS情境科學教材",
+        "channel": "LIS 情境科學教材",
+        "channelURL": "https://www.youtube.com/@LISscience",
+        "thumbnailURL": "https://i.ytimg.com/vi/--r7Q_D8Emg/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "-i46ZWszjds",
+      "url": "https://www.youtube.com/watch?v=-i46ZWszjds",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D-i46ZWszjds&format=json",
+      "checkedAt": "2026-12-02T11:36:45.538Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六下_單元03_04_概念3_柱體體積公式（三）",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/-i46ZWszjds/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "-TyFtrLlcek",
+      "url": "https://www.youtube.com/watch?v=-TyFtrLlcek",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D-TyFtrLlcek&format=json",
+      "checkedAt": "2026-12-02T11:36:45.404Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "單元4_11 概念1 被除數除數和商的關係",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/-TyFtrLlcek/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "0j0Gum-eek4",
+      "url": "https://www.youtube.com/watch?v=0j0Gum-eek4",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D0j0Gum-eek4&format=json",
+      "checkedAt": "2026-12-02T11:36:45.593Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六上第三單元數量關係11 堆疊問題   例題5",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/0j0Gum-eek4/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "1APD3LHRFSA",
+      "url": "https://www.youtube.com/watch?v=1APD3LHRFSA",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D1APD3LHRFSA&format=json",
+      "checkedAt": "2026-12-02T11:36:45.032Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五上 單元5 13 概念2 圓心角",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/1APD3LHRFSA/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "2engKaBrnFc",
+      "url": "https://www.youtube.com/watch?v=2engKaBrnFc",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D2engKaBrnFc&format=json",
+      "checkedAt": "2026-12-02T11:36:45.205Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五下_單元04_19_概念1_被乘數、乘數與積的關係",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/2engKaBrnFc/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "3o-egPlGS5k",
+      "url": "https://www.youtube.com/watch?v=3o-egPlGS5k",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D3o-egPlGS5k&format=json",
+      "checkedAt": "2026-12-02T11:36:45.225Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五下_單元10_26_例題3_繪製變形的折線圖",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/3o-egPlGS5k/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "42wH3iY17c4",
+      "url": "https://www.youtube.com/watch?v=42wH3iY17c4",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D42wH3iY17c4&format=json",
+      "checkedAt": "2026-12-02T11:36:45.268Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五下_單元08_07_例題2_",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/42wH3iY17c4/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "4is0Yhat2XI",
+      "url": "https://www.youtube.com/watch?v=4is0Yhat2XI",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D4is0Yhat2XI&format=json",
+      "checkedAt": "2026-12-02T11:36:45.362Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六上單元2 16 概念1 被除數、除數和商的關係mp4",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/4is0Yhat2XI/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "5ADgCiVbHGA",
+      "url": "https://www.youtube.com/watch?v=5ADgCiVbHGA",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D5ADgCiVbHGA&format=json",
+      "checkedAt": "2026-12-02T11:36:45.299Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五下_單元09_24_例題6_分鐘、秒鐘的複名數單位換算成分鐘的單名數單位",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/5ADgCiVbHGA/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "6A_ufqacK8Y",
+      "url": "https://www.youtube.com/watch?v=6A_ufqacK8Y",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D6A_ufqacK8Y&format=json",
+      "checkedAt": "2026-12-02T11:36:45.463Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六上 單元8 1 溫故知新1 長度的換算",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/6A_ufqacK8Y/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "6B3CVv210Ho",
+      "url": "https://www.youtube.com/watch?v=6B3CVv210Ho",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D6B3CVv210Ho&format=json",
+      "checkedAt": "2026-12-02T11:36:44.865Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五上 單元2 12 例題5 最大公因數",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/6B3CVv210Ho/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "7O_yjWZq8tQ",
+      "url": "https://www.youtube.com/watch?v=7O_yjWZq8tQ",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D7O_yjWZq8tQ&format=json",
+      "checkedAt": "2026-12-02T11:36:45.480Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六上 單元9 2 概念1 放大圖和縮圖",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/7O_yjWZq8tQ/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "7RXAizOH20U",
+      "url": "https://www.youtube.com/watch?v=7RXAizOH20U",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D7RXAizOH20U&format=json",
+      "checkedAt": "2026-12-02T11:36:45.333Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六上 單元1 19 例題2 平分問題",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/7RXAizOH20U/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "8CN0e2aYbu0",
+      "url": "https://www.youtube.com/watch?v=8CN0e2aYbu0",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D8CN0e2aYbu0&format=json",
+      "checkedAt": "2026-12-02T11:36:45.121Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五上 單元10 26 例題3 透過球的直徑大小，判斷容器大小",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/8CN0e2aYbu0/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "93ziY-JnvS4",
+      "url": "https://www.youtube.com/watch?v=93ziY-JnvS4",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D93ziY-JnvS4&format=json",
+      "checkedAt": "2026-12-02T11:36:45.220Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五下_單元05_03_例題3_報讀千億以內的數",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/93ziY-JnvS4/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "99bBV6DpssI",
+      "url": "https://www.youtube.com/watch?v=99bBV6DpssI",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D99bBV6DpssI&format=json",
+      "checkedAt": "2026-12-02T11:36:45.619Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六下_單元06_04_例題2_報讀圓形圖2",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/99bBV6DpssI/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "9J0312eCjPY",
+      "url": "https://www.youtube.com/watch?v=9J0312eCjPY",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D9J0312eCjPY&format=json",
+      "checkedAt": "2026-12-02T11:36:45.252Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五下_單元06_25_例題6_帶小數化帶（假）分數",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/9J0312eCjPY/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "9oRQTrSSfc8",
+      "url": "https://www.youtube.com/watch?v=9oRQTrSSfc8",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D9oRQTrSSfc8&format=json",
+      "checkedAt": "2026-12-02T11:36:45.441Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六上 單元6 11 例題2 複合圖形求周長",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/9oRQTrSSfc8/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "9weYas8iWgc",
+      "url": "https://www.youtube.com/watch?v=9weYas8iWgc",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D9weYas8iWgc&format=json",
+      "checkedAt": "2026-12-02T11:36:44.980Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五上 單元3 4 例題2 倍數",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/9weYas8iWgc/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "aOrdDJK1B2Q",
+      "url": "https://www.youtube.com/watch?v=aOrdDJK1B2Q",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DaOrdDJK1B2Q&format=json",
+      "checkedAt": "2026-12-02T11:36:45.365Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "翰林六上_單元3-2_例題1_圖形規律問題",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/aOrdDJK1B2Q/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "avCL5Lov92o",
+      "url": "https://www.youtube.com/watch?v=avCL5Lov92o",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DavCL5Lov92o&format=json",
+      "checkedAt": "2026-12-02T11:36:45.661Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五上 - 小數的加減(多位小數)上 - 小數位數",
+        "channel": "窮人的補習班 - 老明說數學",
+        "channelURL": "https://www.youtube.com/@%E7%AA%AE%E4%BA%BA%E7%9A%84%E8%A3%9C%E7%BF%92%E7%8F%AD-%E8%80%81%E6%98%8E%E8%AA%AA",
+        "thumbnailURL": "https://i.ytimg.com/vi/avCL5Lov92o/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "D_Pbq7YDGDw",
+      "url": "https://www.youtube.com/watch?v=D_Pbq7YDGDw",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DD_Pbq7YDGDw&format=json",
+      "checkedAt": "2026-12-02T11:36:45.188Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五下_單元04_01_溫故知新1_一、二位小數乘以整數",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/D_Pbq7YDGDw/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "Dp9Dw1svKwE",
+      "url": "https://www.youtube.com/watch?v=Dp9Dw1svKwE",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DDp9Dw1svKwE&format=json",
+      "checkedAt": "2026-12-02T11:36:45.035Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五上 單元6 5 例題4 異分母分數的加法（帶分數加假分數）",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/Dp9Dw1svKwE/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "Elgj8K2G0H4",
+      "url": "https://www.youtube.com/watch?v=Elgj8K2G0H4",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DElgj8K2G0H4&format=json",
+      "checkedAt": "2026-12-02T11:36:45.181Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五下_單元03_15_概念1_常見的容量單位",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/Elgj8K2G0H4/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "EZdpP79cXXw",
+      "url": "https://www.youtube.com/watch?v=EZdpP79cXXw",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DEZdpP79cXXw&format=json",
+      "checkedAt": "2026-12-02T11:36:45.258Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五下_單元07_12_概念3_堆疊後的表面積",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/EZdpP79cXXw/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "F_3fdCeG1NI",
+      "url": "https://www.youtube.com/watch?v=F_3fdCeG1NI",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DF_3fdCeG1NI&format=json",
+      "checkedAt": "2026-12-02T11:36:45.532Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六下_單元02_18_例題2_順逆流航行時間",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/F_3fdCeG1NI/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "F5ly_dXIphM",
+      "url": "https://www.youtube.com/watch?v=F5ly_dXIphM",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DF5ly_dXIphM&format=json",
+      "checkedAt": "2026-12-02T11:36:45.161Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五下_單元02_23_例題3_真分數 ÷ 整數",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/F5ly_dXIphM/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "GHFV3RIE9pw",
+      "url": "https://www.youtube.com/watch?v=GHFV3RIE9pw",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DGHFV3RIE9pw&format=json",
+      "checkedAt": "2026-12-02T11:36:45.620Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六下_單元06_19_例題2_抽球問題2",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/GHFV3RIE9pw/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "GJmzOJxtZX4",
+      "url": "https://www.youtube.com/watch?v=GJmzOJxtZX4",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DGJmzOJxtZX4&format=json",
+      "checkedAt": "2026-12-02T11:36:45.296Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五下_單元08_15_例題1_百分率的應用",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/GJmzOJxtZX4/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "GLVmTyUe8tc",
+      "url": "https://www.youtube.com/watch?v=GLVmTyUe8tc",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DGLVmTyUe8tc&format=json",
+      "checkedAt": "2026-12-02T11:36:44.861Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五上 單元1 12 例題3 先取概數再做加減",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/GLVmTyUe8tc/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "gMJbQdAT9x4",
+      "url": "https://www.youtube.com/watch?v=gMJbQdAT9x4",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DgMJbQdAT9x4&format=json",
+      "checkedAt": "2026-12-02T11:36:45.144Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五下_單元01_14_例題3_簡單複合形體的體積（三）",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/gMJbQdAT9x4/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "gynK2019aPQ",
+      "url": "https://www.youtube.com/watch?v=gynK2019aPQ",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DgynK2019aPQ&format=json",
+      "checkedAt": "2026-12-02T11:36:45.408Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六上第五單元比與比值17 比的應用 例題9",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/gynK2019aPQ/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "HBNFtOUWOIY",
+      "url": "https://www.youtube.com/watch?v=HBNFtOUWOIY",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DHBNFtOUWOIY&format=json",
+      "checkedAt": "2026-12-02T11:36:45.561Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六下_單元03_16_概念3_柱體表面積公式（三）",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/HBNFtOUWOIY/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "hJLvZZ-l3PM",
+      "url": "https://www.youtube.com/watch?v=hJLvZZ-l3PM",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DhJLvZZ-l3PM&format=json",
+      "checkedAt": "2026-12-02T11:36:45.474Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六上 單元8 20 例題1 速率單位的換算",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/hJLvZZ-l3PM/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "ipKlDKvg51A",
+      "url": "https://www.youtube.com/watch?v=ipKlDKvg51A",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DipKlDKvg51A&format=json",
+      "checkedAt": "2026-12-02T11:36:45.443Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六上 單元7 7 概念2 圓面積公式",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/ipKlDKvg51A/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "iYBmf0H3js8",
+      "url": "https://www.youtube.com/watch?v=iYBmf0H3js8",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DiYBmf0H3js8&format=json",
+      "checkedAt": "2026-12-02T11:36:44.863Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五上 單元2 3 例題1 整除",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/iYBmf0H3js8/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "iZ84lByEhsg",
+      "url": "https://www.youtube.com/watch?v=iZ84lByEhsg",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DiZ84lByEhsg&format=json",
+      "checkedAt": "2026-12-02T11:36:45.173Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五下_單元03_03_例題1_容積的意義與單位（正方體）",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/iZ84lByEhsg/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "J9NPMoWm1SI",
+      "url": "https://www.youtube.com/watch?v=J9NPMoWm1SI",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DJ9NPMoWm1SI&format=json",
+      "checkedAt": "2026-12-02T11:36:45.228Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五下_單元06_05_例題4_商是 3 位小數",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/J9NPMoWm1SI/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "kWLu-xgXhRM",
+      "url": "https://www.youtube.com/watch?v=kWLu-xgXhRM",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DkWLu-xgXhRM&format=json",
+      "checkedAt": "2026-12-02T11:36:44.988Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五上 單元4 11 概念1 用分數表示整數相除的結果",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/kWLu-xgXhRM/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "lHQ_Wrf8ZaU",
+      "url": "https://www.youtube.com/watch?v=lHQ_Wrf8ZaU",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DlHQ_Wrf8ZaU&format=json",
+      "checkedAt": "2026-12-02T11:36:45.510Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六下_單元01_30_概念1_結合律",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/lHQ_Wrf8ZaU/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "lIlMCwp9ylQ",
+      "url": "https://www.youtube.com/watch?v=lIlMCwp9ylQ",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DlIlMCwp9ylQ&format=json",
+      "checkedAt": "2026-12-02T11:36:45.361Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六上單元2 3 例題1 最簡分數 mov",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/lIlMCwp9ylQ/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "LpkJUng6p1o",
+      "url": "https://www.youtube.com/watch?v=LpkJUng6p1o",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DLpkJUng6p1o&format=json",
+      "checkedAt": "2026-12-02T11:36:45.093Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五上 單元9 02 概念1 平行四邊形的面積",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/LpkJUng6p1o/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "Mkr-onFqbq4",
+      "url": "https://www.youtube.com/watch?v=Mkr-onFqbq4",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DMkr-onFqbq4&format=json",
+      "checkedAt": "2026-12-02T11:36:45.073Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五上 單元7 13 例題4 判斷2次對摺剪裁後的圖形樣式",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/Mkr-onFqbq4/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "MWEgfu0lgvo",
+      "url": "https://www.youtube.com/watch?v=MWEgfu0lgvo",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DMWEgfu0lgvo&format=json",
+      "checkedAt": "2026-12-02T11:36:45.113Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五上 單元10 2 概念2 角柱與圓柱",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/MWEgfu0lgvo/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "N106-kP8KBg",
+      "url": "https://www.youtube.com/watch?v=N106-kP8KBg",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DN106-kP8KBg&format=json",
+      "checkedAt": "2026-12-02T11:36:45.639Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "《新科學探險隊》「追尋太陽的考驗」太陽系列EP2：太陽高度角的觀測│LIS情境科學教材",
+        "channel": "LIS 情境科學教材",
+        "channelURL": "https://www.youtube.com/@LISscience",
+        "thumbnailURL": "https://i.ytimg.com/vi/N106-kP8KBg/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "NagAneeNrhY",
+      "url": "https://www.youtube.com/watch?v=NagAneeNrhY",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DNagAneeNrhY&format=json",
+      "checkedAt": "2026-12-02T11:36:45.374Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "01_翰林六上_單元3-1_概念1_封閉圖形：間隔物數量=間隔數",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/NagAneeNrhY/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "nzvsbWZLddc",
+      "url": "https://www.youtube.com/watch?v=nzvsbWZLddc",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DnzvsbWZLddc&format=json",
+      "checkedAt": "2026-12-02T11:36:44.695Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五上 單元1 1 概念1 認識三位小數",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/nzvsbWZLddc/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "oDWUJCgNJjw",
+      "url": "https://www.youtube.com/watch?v=oDWUJCgNJjw",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DoDWUJCgNJjw&format=json",
+      "checkedAt": "2026-12-02T11:36:45.499Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六下_單元01_06_溫故知新4_小數的除法（沒有餘數）",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/oDWUJCgNJjw/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "omAjYXydgPU",
+      "url": "https://www.youtube.com/watch?v=omAjYXydgPU",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DomAjYXydgPU&format=json",
+      "checkedAt": "2026-12-02T11:36:45.484Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六上 單元9 11 概念2 比例尺的應用",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/omAjYXydgPU/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "QJJLOex1Joc",
+      "url": "https://www.youtube.com/watch?v=QJJLOex1Joc",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DQJJLOex1Joc&format=json",
+      "checkedAt": "2026-12-02T11:36:45.582Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六下_單元05_02_例題1_和差問題求兩數",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/QJJLOex1Joc/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "Qx_dCESIQy4",
+      "url": "https://www.youtube.com/watch?v=Qx_dCESIQy4",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DQx_dCESIQy4&format=json",
+      "checkedAt": "2026-12-02T11:36:45.075Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五上 單元8 2 例題2 連除2數等於除以2數的積",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/Qx_dCESIQy4/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "r67QoRSoKnU",
+      "url": "https://www.youtube.com/watch?v=r67QoRSoKnU",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dr67QoRSoKnU&format=json",
+      "checkedAt": "2026-12-02T11:36:45.049Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五上 單元7 3 例題2 找出對稱軸數量",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/r67QoRSoKnU/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "riuKrrlrgqo",
+      "url": "https://www.youtube.com/watch?v=riuKrrlrgqo",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DriuKrrlrgqo&format=json",
+      "checkedAt": "2026-12-02T11:36:45.331Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五下_單元10_20_例題6_面積單位之間的關係",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/riuKrrlrgqo/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "rPEHjQqghw4",
+      "url": "https://www.youtube.com/watch?v=rPEHjQqghw4",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DrPEHjQqghw4&format=json",
+      "checkedAt": "2026-12-02T11:36:45.038Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五上 單元6 16 例題5 分數的應用（異分母分數的加減法）",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/rPEHjQqghw4/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "SGxMeV5J4UM",
+      "url": "https://www.youtube.com/watch?v=SGxMeV5J4UM",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DSGxMeV5J4UM&format=json",
+      "checkedAt": "2026-12-02T11:36:45.404Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "單元4_1 溫故知新1 小數",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/SGxMeV5J4UM/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "siellLcRv0Q",
+      "url": "https://www.youtube.com/watch?v=siellLcRv0Q",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DsiellLcRv0Q&format=json",
+      "checkedAt": "2026-12-02T11:36:45.450Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六上 單元7 20 例題7 牛吃草題型二",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/siellLcRv0Q/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "SLE054HpAjc",
+      "url": "https://www.youtube.com/watch?v=SLE054HpAjc",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DSLE054HpAjc&format=json",
+      "checkedAt": "2026-12-02T11:36:45.521Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六下_單元02_04_溫故知新4_速率的換算",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/SLE054HpAjc/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "SLPSpW0zwE4",
+      "url": "https://www.youtube.com/watch?v=SLPSpW0zwE4",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DSLPSpW0zwE4&format=json",
+      "checkedAt": "2026-12-02T11:36:45.257Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五下_單元07_02_概念1_正方體的展開圖",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/SLPSpW0zwE4/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "T6McBKk7nqI",
+      "url": "https://www.youtube.com/watch?v=T6McBKk7nqI",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DT6McBKk7nqI&format=json",
+      "checkedAt": "2026-12-02T11:36:45.076Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五上 單元8 19 例題2 平均問題",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/T6McBKk7nqI/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "tSZ-6vGcz7k",
+      "url": "https://www.youtube.com/watch?v=tSZ-6vGcz7k",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DtSZ-6vGcz7k&format=json",
+      "checkedAt": "2026-12-02T11:36:44.986Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五上 單元4 1 概念1 擴分",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/tSZ-6vGcz7k/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "uEMMun5lYr0",
+      "url": "https://www.youtube.com/watch?v=uEMMun5lYr0",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DuEMMun5lYr0&format=json",
+      "checkedAt": "2026-12-02T11:36:45.016Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五上 單元5 3 概念2 正多邊形",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/uEMMun5lYr0/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "UIOsLk0rHMY",
+      "url": "https://www.youtube.com/watch?v=UIOsLk0rHMY",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DUIOsLk0rHMY&format=json",
+      "checkedAt": "2026-12-02T11:36:45.573Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六下_單元04_17_例題3_從母子差求基準量、比較量",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/UIOsLk0rHMY/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "uLJyRuMtGGc",
+      "url": "https://www.youtube.com/watch?v=uLJyRuMtGGc",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DuLJyRuMtGGc&format=json",
+      "checkedAt": "2026-12-02T11:36:45.566Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六下_單元04_02_溫故知新2_最簡單整數比",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/uLJyRuMtGGc/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "V6ForSlahXg",
+      "url": "https://www.youtube.com/watch?v=V6ForSlahXg",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DV6ForSlahXg&format=json",
+      "checkedAt": "2026-12-02T11:36:44.985Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五上 單元3 8 例題4 公倍數",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/V6ForSlahXg/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "vGJlav5Iduo",
+      "url": "https://www.youtube.com/watch?v=vGJlav5Iduo",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DvGJlav5Iduo&format=json",
+      "checkedAt": "2026-12-02T11:36:45.130Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五下_單元01_06_例題1_已知體積求長度",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/vGJlav5Iduo/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "W8CMC98iRBc",
+      "url": "https://www.youtube.com/watch?v=W8CMC98iRBc",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DW8CMC98iRBc&format=json",
+      "checkedAt": "2026-12-02T11:36:45.405Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六上第五單元比與比值7 比與比值 例題3",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/W8CMC98iRBc/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "XpyXjinXNdw",
+      "url": "https://www.youtube.com/watch?v=XpyXjinXNdw",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DXpyXjinXNdw&format=json",
+      "checkedAt": "2026-12-02T11:36:45.299Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五下_單元09_15_例題4_時間的間隔應用問題",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/XpyXjinXNdw/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "xsHof4G4xmo",
+      "url": "https://www.youtube.com/watch?v=xsHof4G4xmo",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DxsHof4G4xmo&format=json",
+      "checkedAt": "2026-12-02T11:36:45.158Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五下_單元02_01_例題1_整數 × 真分數（離散量）",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/xsHof4G4xmo/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "xsSV7Pjgmk0",
+      "url": "https://www.youtube.com/watch?v=xsSV7Pjgmk0",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DxsSV7Pjgmk0&format=json",
+      "checkedAt": "2026-12-02T11:36:45.111Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五上 單元9 11 例題1 複合圖形的面積",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/xsSV7Pjgmk0/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "xzJmr9qpwM0",
+      "url": "https://www.youtube.com/watch?v=xzJmr9qpwM0",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DxzJmr9qpwM0&format=json",
+      "checkedAt": "2026-12-02T11:36:45.321Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "五下_單元10_02_例題2_公尺換算成公里(2)",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/xzJmr9qpwM0/hqdefault.jpg"
+      }
+    },
+    {
+      "id": "ZilKJP3izvU",
+      "url": "https://www.youtube.com/watch?v=ZilKJP3izvU",
+      "metadataURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DZilKJP3izvU&format=json",
+      "checkedAt": "2026-12-02T11:36:45.433Z",
+      "status": "verified",
+      "httpStatus": 200,
+      "metadata": {
+        "title": "六上 單元6 4 概念3 圓周率",
+        "channel": "均一教育平台 Junyi Academy",
+        "channelURL": "https://www.youtube.com/@JunyiAcademy",
+        "thumbnailURL": "https://i.ytimg.com/vi/ZilKJP3izvU/hqdefault.jpg"
+      }
+    }
+  ]
+}
