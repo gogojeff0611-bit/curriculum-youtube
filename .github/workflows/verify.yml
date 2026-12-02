@@ -1,0 +1,42 @@
+name: Verify curriculum and responsive UI
+
+on:
+  push:
+    branches: [main, feature/ui-redesign]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.head_ref || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm test
+      - name: Verify course interactions and responsive layouts
+        env:
+          BASE_URL: http://127.0.0.1:3000/
+        run: |
+          npm run dev > /tmp/curriculum-server.log 2>&1 &
+          node -e 'const check=async()=>{for(let attempt=0;attempt<30;attempt++){try{const response=await fetch(process.env.BASE_URL);if(response.ok)return;}catch{}await new Promise(resolve=>setTimeout(resolve,300));}throw new Error("Development server did not start");};check().catch(error=>{console.error(error);process.exit(1)});'
+          npm run test:browser
+      - name: Save browser results and screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: browser-results
+          path: test-results/
+          if-no-files-found: ignore
