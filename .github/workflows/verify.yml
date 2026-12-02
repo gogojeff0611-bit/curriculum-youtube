@@ -2,7 +2,7 @@ name: Verify curriculum and responsive UI
 
 on:
   push:
-    branches: [main, feature/ui-redesign, feature/exam-bank]
+    branches: [main, feature/ui-redesign, feature/exam-bank, feature/exam-bank-batch3]
   pull_request:
     branches: [main]
   workflow_dispatch:

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02",
+  "checkedAt": "2026-12-03",
   "results": [
     {
       "url": "https://course.tn.edu.tw/course/114E%E5%92%8C%E9%A0%86%E5%9C%8B%E5%B0%8FC8-1%E5%90%84%E5%B9%B4%E7%B4%9A%E6%AD%B7%E5%B9%B4%E6%95%99%E7%A7%91%E6%9B%B8%E9%81%B8%E7%94%A8%E7%89%88%E6%9C%AC%E4%B8%80%E8%A6%BD%E8%A1%A80629002030.pdf",
@@ -35,7 +35,7 @@
       "contentType": "text/html; charset=UTF-8",
       "kind": "html",
       "bytes": 162212,
-      "sha256": "b1a1ba0df2fe3f2c3b28b9c0b73985afef886b548bb00bde3504a8d4d7cd1c7d"
+      "sha256": "3d83609c5ebb02a431fcb9dfa21d6cbcd94e92a421ebea7b27822a28d9aca05e"
     },
     {
       "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1673&cat_sn=278&fn=11402%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A9%95%E9%87%8F%E4%BA%94%E5%B9%B4%E7%B4%9A%E6%95%B8%E5%AD%B8%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
@@ -62,7 +62,7 @@
       "contentType": "text/html; charset=UTF-8",
       "kind": "html",
       "bytes": 160886,
-      "sha256": "ef55a9fbb26c90f66b23b1fee0c8bc82cf8165daa5b0ba163adcf8ba2ecca16e"
+      "sha256": "170ad89675a2d33ed0fd46ef99ab59eaae60a25e083feda6e7a7193abf809818"
     },
     {
       "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1265&cat_sn=227&fn=113-01%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A9%95%E9%87%8F%E4%BA%94%E5%B9%B4%E7%B4%9A%E7%A4%BE%E6%9C%83%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
@@ -89,7 +89,7 @@
       "contentType": "text/html; charset=UTF-8",
       "kind": "html",
       "bytes": 160914,
-      "sha256": "6b5f1be264b198ebd7e24c2fda16c58bb2f990f0ec234b13bccd303f8b7b76f3"
+      "sha256": "df5ea2f50e8e30214cf4052fd0ca7b9bb7f8329debac76040a398c04b8856aac"
     },
     {
       "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1320&cat_sn=233&fn=113-01%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A9%95%E9%87%8F%E4%BA%94%E5%B9%B4%E7%B4%9A%E7%A4%BE%E6%9C%83%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
@@ -143,7 +143,7 @@
       "contentType": "text/html; charset=UTF-8",
       "kind": "html",
       "bytes": 159591,
-      "sha256": "5f04f0cb84f594fde10e993d8bf2cac560427d2ac16e0e8b8c971d7b9ef1ca15"
+      "sha256": "6b996b48c2e3cf3daaba4539bbeb36746170058cf79c674d323aa3ff2bd55161"
     },
     {
       "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1499&cat_sn=256&fn=113-02%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A9%95%E9%87%8F%E4%BA%94%E5%B9%B4%E7%B4%9A%E7%A4%BE%E6%9C%83%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
@@ -170,7 +170,7 @@
       "contentType": "text/html; charset=UTF-8",
       "kind": "html",
       "bytes": 159588,
-      "sha256": "05e05a9cae7771f938fd1562a4cb6d65f4c98b9d70898aec79f2f32f0b3e616d"
+      "sha256": "278a51a077106ce06b8dc9a265b319e5c0b87c735574d184b1968c593354c098"
     },
     {
       "url": "https://www.myps.hlc.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=8668&cat_sn=957&fn=115%E5%AD%B8%E5%B9%B4%E5%BA%A6%E4%BA%94%E4%B8%8A%E6%95%B8%E5%AD%B8%E6%9C%9F%E4%B8%AD%E8%80%83%E5%8D%B7_%E9%A1%8C%E7%9B%AE%E7%89%88.pdf",
@@ -224,7 +224,7 @@
       "contentType": "text/html; charset=UTF-8",
       "kind": "html",
       "bytes": 147686,
-      "sha256": "93e777feaed1ca20c28c2a14831009438bdcfe28b9bdff8d8e3281fd5f2281f4"
+      "sha256": "1f5ad456102863328849e2f68a99070b52a2f79a10c89050bef2394abc8f0bea"
     },
     {
       "url": "https://achses.hses.tn.edu.tw/modules/tadnews/index.php?op=tufdl&files_sn=6542&fn=%E5%92%8C%E9%A0%86%E5%9C%8B%E5%B0%8F%20113%20%E5%AD%B8%E5%B9%B4%E5%BA%A6%E6%95%99%E7%A7%91%E6%9B%B8%E7%89%88%E6%9C%AC.pdf",
@@ -260,7 +260,7 @@
       "contentType": "text/html; charset=UTF-8",
       "kind": "html",
       "bytes": 162283,
-      "sha256": "537b8da0b0713914a2dd7ac062c556c938e035216f3f2b4b217d8edd1656302b"
+      "sha256": "4d5ed3d9f1438e5c21c8de32646ee0c0a0198a9882a9857e8cf09ad63a1590cc"
     },
     {
       "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1495&cat_sn=255&fn=113-02%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E6%95%B8%E5%AD%B8%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
@@ -287,7 +287,7 @@
       "contentType": "text/html; charset=UTF-8",
       "kind": "html",
       "bytes": 162236,
-      "sha256": "15ab3183a33720f84236fdae3170679c90ddb80a0159d8dbc6ce1115a7d12378"
+      "sha256": "71f6f17c6a774f7d5d057bbcedd6f28562972fe0ae8adda23fab8398518e2c8d"
     },
     {
       "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1556&cat_sn=264&fn=114-01%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E7%A4%BE%E6%9C%83%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
@@ -314,7 +314,7 @@
       "contentType": "text/html; charset=UTF-8",
       "kind": "html",
       "bytes": 160917,
-      "sha256": "bbbd41d97b7050faa243a7c3e0d16e2ad8aee0751c186c0f64a21d097447ecc3"
+      "sha256": "61c7350a72e3cf612259c8f8614981cc05f604b0f1a73b779291f793dd085c3a"
     },
     {
       "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1622&cat_sn=271&fn=11401%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E7%A4%BE%E6%9C%83%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
@@ -368,7 +368,7 @@
       "contentType": "text/html; charset=UTF-8",
       "kind": "html",
       "bytes": 160892,
-      "sha256": "4026a9d2137f3e1933ae280e91c635b5670723e1da3b84e45266fa71ae38b72c"
+      "sha256": "bc63ce882ec92c2fb1c66234dc9a6b8de01df0d2bfe6e9692484d90659bc7426"
     },
     {
       "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1742&cat_sn=286&fn=11402%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E7%A4%BE%E6%9C%83%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
@@ -395,7 +395,385 @@
       "contentType": "text/html; charset=UTF-8",
       "kind": "html",
       "bytes": 160887,
-      "sha256": "11e0bfdc9ec1c94347129b828acf2b4f6c62cb427de466f43544f0bf32f444bb"
+      "sha256": "e4c827d1fd0b6074e9603976d164b739153c53b5f2832ef86d83c69611e598a0"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1263&cat_sn=227&fn=113-01%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A9%95%E9%87%8F%E4%BA%94%E5%B9%B4%E7%B4%9A%E8%87%AA%E7%84%B6%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 5734563,
+      "sha256": "c9c4501737d5b546106f3f99de24f2518349340c02b6dab9e4d34d815426ca6e"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1262&cat_sn=227&fn=113-01%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A9%95%E9%87%8F%E4%BA%94%E5%B9%B4%E7%B4%9A%E8%87%AA%E7%84%B6%E7%A7%91%E8%A9%95%E9%87%8F%E7%AD%94%E6%A1%88%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 824016,
+      "sha256": "3ab85192f411792d6cd487e542e7b4b74603928c7f06c2c6a050def53576060c"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1430&cat_sn=249&fn=113-02%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A9%95%E9%87%8F%E4%BA%94%E5%B9%B4%E7%B4%9A%E8%87%AA%E7%84%B6%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 454724,
+      "sha256": "cbd8bc335fde9315647a79dc34df8b38b534ea0bdb6aaa65a3d1a661526c28b4"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1429&cat_sn=249&fn=113-02%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A9%95%E9%87%8F%E4%BA%94%E5%B9%B4%E7%B4%9A%E8%87%AA%E7%84%B6%E7%A7%91%E8%A9%95%E9%87%8F%E7%AD%94%E6%A1%88%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 455064,
+      "sha256": "910116e83db78029ecb4f938e44aa807b4829cbef64fb54c40452f82a0be493a"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1497&cat_sn=256&fn=113-02%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A9%95%E9%87%8F%E4%BA%94%E5%B9%B4%E7%B4%9A%E8%87%AA%E7%84%B6%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 493167,
+      "sha256": "660ba30c3bf97aed67672b8c89683279c4a79b9bafe1d70b90bd8f7bd5b2bf3d"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1496&cat_sn=256&fn=113-02%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A9%95%E9%87%8F%E4%BA%94%E5%B9%B4%E7%B4%9A%E8%87%AA%E7%84%B6%E7%A7%91%E8%A9%95%E9%87%8F%E7%AD%94%E6%A1%88%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 503777,
+      "sha256": "445241e4bc9541dee832fab9bc358162bcbfb6778a988107602ce6f3f1498c35"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?of_cat_sn=263",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "text/html; charset=UTF-8",
+      "kind": "html",
+      "bytes": 160917,
+      "sha256": "bc91c7f3edb55921a8e7e19de3581f7bf9ff89ea77b14bdf3d590e7832b4e42a"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1544&cat_sn=263&fn=114-01%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A9%95%E9%87%8F%E4%BA%94%E5%B9%B4%E7%B4%9A%E7%A4%BE%E6%9C%83%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 3047239,
+      "sha256": "92c54a6d54b0d41e76a94ed673ff228e00620dca32d27198968a1a1e02a85d67"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1543&cat_sn=263&fn=114-01%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A9%95%E9%87%8F%E4%BA%94%E5%B9%B4%E7%B4%9A%E7%A4%BE%E6%9C%83%E7%A7%91%E8%A9%95%E9%87%8F%E7%AD%94%E6%A1%88%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 3294410,
+      "sha256": "827f89058d5d3c92347ac739cf076c7aa1a6a9f168e57e6c6dabe1f246f0595a"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tadnews/index.php?nsn=6094",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "text/html; charset=UTF-8",
+      "kind": "html",
+      "bytes": 147749,
+      "sha256": "db4e5243e46bdfaea9eaca8df0f8b5495b00d59154741414327c50b65353c239"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tadnews/index.php?op=tufdl&files_sn=8589&fn=%E5%92%8C%E9%A0%86%E5%9C%8B%E5%B0%8F%20114%20%E5%AD%B8%E5%B9%B4%E5%BA%A6%E6%95%99%E7%A7%91%E6%9B%B8%E7%89%88%E6%9C%AC.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 69835,
+      "sha256": "33b5f2626923322aa0fdeacfd3caf581d1b83ebdfacf2ccc250837332f9111f4"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1609&cat_sn=270&fn=11401%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A9%95%E9%87%8F%E4%BA%94%E5%B9%B4%E7%B4%9A%E7%A4%BE%E6%9C%83%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 317400,
+      "sha256": "2b32b3686eec1f933b7d430562e478b9bc83d9bf8ee56c02765a4f1f95d7e25b"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1608&cat_sn=270&fn=11401%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A9%95%E9%87%8F%E4%BA%94%E5%B9%B4%E7%B4%9A%E7%A4%BE%E6%9C%83%E7%A7%91%E8%A9%95%E9%87%8F%E7%AD%94%E6%A1%88%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 333981,
+      "sha256": "433bf5d059c3ad748a1b8080a7e9b35bc983792eaaa5c9e4ad9bdefa99207c39"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1607&cat_sn=270&fn=11401%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A9%95%E9%87%8F%E4%BA%94%E5%B9%B4%E7%B4%9A%E8%87%AA%E7%84%B6%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 431916,
+      "sha256": "b1f6a603ed7f49c64773cfae6d3320b6c6afecb5ba09053bac7403716a53b78a"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1606&cat_sn=270&fn=11401%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A9%95%E9%87%8F%E4%BA%94%E5%B9%B4%E7%B4%9A%E8%87%AA%E7%84%B6%E7%A7%91%E8%A9%95%E9%87%8F%E7%AD%94%E6%A1%88%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 445462,
+      "sha256": "72f6aad94055937a615980a7d24e8fbeb20bad37dce1c68446cabf8292b416d2"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1666&cat_sn=278&fn=11402%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A9%95%E9%87%8F%E4%BA%94%E5%B9%B4%E7%B4%9A%E7%A4%BE%E6%9C%83%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 227345,
+      "sha256": "f015e9854366e8e8f1a575a5997fe400e0a14a9c044fca17f18a16d83aacda74"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1665&cat_sn=278&fn=11402%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A9%95%E9%87%8F%E4%BA%94%E5%B9%B4%E7%B4%9A%E7%A4%BE%E6%9C%83%E7%A7%91%E8%A9%95%E9%87%8F%E7%AD%94%E6%A1%88%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 135466,
+      "sha256": "ea8b903def562ea47c1e6ed0855ae8966ab8ad69e38c28d9f43ef6a9e68c0781"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?of_cat_sn=285",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "text/html; charset=UTF-8",
+      "kind": "html",
+      "bytes": 160890,
+      "sha256": "054e942c602214056fb50f2e6c7ca45b19c08d5a4a30f382017a2dda2c9a6e51"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1730&cat_sn=285&fn=11402%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A9%95%E9%87%8F%E4%BA%94%E5%B9%B4%E7%B4%9A%E7%A4%BE%E6%9C%83%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 354206,
+      "sha256": "5eebdc689cad86744480fc671fd74072d4264536793a8fd439a4863f414a70d5"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1729&cat_sn=285&fn=11402%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A9%95%E9%87%8F%E4%BA%94%E5%B9%B4%E7%B4%9A%E7%A4%BE%E6%9C%83%E7%A7%91%E8%A9%95%E9%87%8F%E7%AD%94%E6%A1%88%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 388037,
+      "sha256": "8a05173d502419e5363f2f9113ad52d81199c7b14d304e9e2c1c2dde07fdbeaa"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?of_cat_sn=228",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "text/html; charset=UTF-8",
+      "kind": "html",
+      "bytes": 162372,
+      "sha256": "57af67e24e00e8fcfa0f5e751c012d66745f0a71f56406934e73769230958649"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1277&cat_sn=228&fn=113-01%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E7%A4%BE%E6%9C%83%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 2070416,
+      "sha256": "50f2552bc5e3ad40666d50f8e655af047a7e1fbb1790dfae0f5f6d287ab55cb1"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1276&cat_sn=228&fn=113-01%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E7%A4%BE%E6%9C%83%E7%A7%91%E8%A9%95%E9%87%8F%E7%AD%94%E6%A1%88%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 2186535,
+      "sha256": "9cfc8ff6e8ae611dbb55d656f32a1b14ad9dae90b2586411b00e07ab2438bb9d"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1331&cat_sn=234&fn=113-01%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E7%A4%BE%E6%9C%83%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 507722,
+      "sha256": "da02442080c36ff53bb9588656bbabf2623b8463043d6fbc31ab9c74427e769f"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1330&cat_sn=234&fn=113-01%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E7%A4%BE%E6%9C%83%E7%A7%91%E8%A9%95%E9%87%8F%E7%AD%94%E6%A1%88%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 3632927,
+      "sha256": "498854be8dad3cdeaa8034c98f769099872105792c59577365bfff5c1a5af4f3"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?of_cat_sn=250",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "text/html; charset=UTF-8",
+      "kind": "html",
+      "bytes": 162245,
+      "sha256": "2ac0d1c6e38d1eedc0d4b70d4d178f2162cf18d3fedc76ce28c0e298fa4a5557"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1441&cat_sn=250&fn=113-02%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E8%87%AA%E7%84%B6%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 5236236,
+      "sha256": "bd2a4aefbb4ad5484312a9824ec655ba178b37081b5397c0bf6c8d5c1a69b152"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1440&cat_sn=250&fn=113-02%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E8%87%AA%E7%84%B6%E7%A7%91%E8%A9%95%E9%87%8F%E7%AD%94%E6%A1%88%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 992259,
+      "sha256": "847aee66fa60459431f8ac4956659942bbda741a9770c1c5128463b3f89fbc4c"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1487&cat_sn=255&fn=113-02%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E7%A4%BE%E6%9C%83%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 2644018,
+      "sha256": "66b75f33c77d3aadf1dff15433e5c6c7b0196c7044369f975823f649c71b3b61"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1486&cat_sn=255&fn=113-02%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E7%A4%BE%E6%9C%83%E7%A7%91%E8%A9%95%E9%87%8F%E7%AD%94%E6%A1%88%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 2860087,
+      "sha256": "d9418c98aa3c376626e86736605a5ba4d8a8f39918e28f10912f5d1ce56663de"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1485&cat_sn=255&fn=113-02%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E8%87%AA%E7%84%B6%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 383292,
+      "sha256": "02056e32aa39a7b1d601b190427fdf3028f6aadb2b272ed085e8bdc60ed933d1"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1484&cat_sn=255&fn=113-02%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E8%87%AA%E7%84%B6%E7%A7%91%E8%A9%95%E9%87%8F%E7%AD%94%E6%A1%88%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 1237604,
+      "sha256": "79b4b4a894a8dea089bf6b8c5f336823e883f6ed02101fba426117b0e1a05639"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1564&cat_sn=264&fn=114-01%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E6%95%B8%E5%AD%B8%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 1703099,
+      "sha256": "9f1f5be3b363d5ff33e2e6425bb46b78746564deec4bc698e80f2831279cdcb2"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1563&cat_sn=264&fn=114-01%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E6%95%B8%E5%AD%B8%E7%A7%91%E8%A9%95%E9%87%8F%E7%AD%94%E6%A1%88%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 1849384,
+      "sha256": "e0faebb4f22d9da71f8d3f6aba13a44b0b98784282f1410a0235e7933b41ad36"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1554&cat_sn=264&fn=114-01%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E8%87%AA%E7%84%B6%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 985625,
+      "sha256": "248be362c897aaa4076387f61654fa9897ea5a6e740e8b0184a5f619d175d71e"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1553&cat_sn=264&fn=114-01%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E8%87%AA%E7%84%B6%E7%A7%91%E8%A9%95%E9%87%8F%E7%AD%94%E6%A1%88%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 6078460,
+      "sha256": "db4abb5b875ddf3a23283f1da9fb2ad0a8985c58fb190f6682f3ee31620c47bd"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1676&cat_sn=279&fn=11402%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E8%87%AA%E7%84%B6%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 894635,
+      "sha256": "facbb9c5f7f92265b493bad4d1d1b91fbdded9893607fbb4fc8b0c7ab2a31eb7"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1675&cat_sn=279&fn=11402%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E8%87%AA%E7%84%B6%E7%A7%91%E8%A9%95%E9%87%8F%E7%AD%94%E6%A1%88%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 917475,
+      "sha256": "59384df9fbccc34b87ed70df0b70e9146ea7a7f2bd13dea8bc913e221917b627"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1749&cat_sn=286&fn=11402%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E6%95%B8%E5%AD%B8%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 223411,
+      "sha256": "8a47cbdef3ccee9adfe0bb049d96e17216ea8ee94b20ef46b19e5b230ad828d4"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1748&cat_sn=286&fn=11402%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E6%95%B8%E5%AD%B8%E7%A7%91%E8%A9%95%E9%87%8F%E7%AD%94%E6%A1%88%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 253977,
+      "sha256": "9a2d71542da7e72bb3925e879497476e4a26fcb2f11782792eb3ba8c0135f682"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1740&cat_sn=286&fn=11402%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E8%87%AA%E7%84%B6%E7%A7%91%E8%A9%95%E9%87%8F%E8%A9%A6%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 354037,
+      "sha256": "92b70efc55f4f8ac4897a39b52b3202d3e7ee142fa8fcaee4492ed098dc10df8"
+    },
+    {
+      "url": "https://achses.hses.tn.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1739&cat_sn=286&fn=11402%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A9%95%E9%87%8F%E5%85%AD%E5%B9%B4%E7%B4%9A%E8%87%AA%E7%84%B6%E7%A7%91%E8%A9%95%E9%87%8F%E7%AD%94%E6%A1%88%E5%8D%B7.pdf",
+      "httpStatus": 200,
+      "curlExitCode": 0,
+      "contentType": "application/pdf",
+      "kind": "pdf",
+      "bytes": 2276083,
+      "sha256": "99df342b67df8501c28f556c90b29612cbd50c2bbd52e88a3a5d7c26eb289aa8"
     }
   ]
 }

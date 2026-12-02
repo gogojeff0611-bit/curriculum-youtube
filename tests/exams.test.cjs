@@ -8,21 +8,25 @@ const source = fs.readFileSync(path.join(root, 'exam-bank-data.js'), 'utf8');
 const core = fs.readFileSync(path.join(root, 'exam-bank-core.js'), 'utf8');
 const { data, bank } = vm.runInNewContext(source + '\n' + core + ';({data:EXAM_BANK_DATA,bank:ExamBank})');
 const research = JSON.parse(fs.readFileSync(path.join(root, 'research/exam-bank/usable-catalog.json'), 'utf8'));
+const verification = JSON.parse(fs.readFileSync(path.join(root, 'research/exam-bank/verification.json'), 'utf8'));
+const original = JSON.parse(fs.readFileSync(path.join(root, 'tests/exam-bank-original-records.json'), 'utf8'));
 const receipts = new Map(JSON.parse(fs.readFileSync(path.join(root, 'research/exam-bank/audit-receipts.json'), 'utf8')).results.map(r => [r.url, r]));
 
-test('only the thirteen curated papers and their actual matching PDF receipts are published', () => {
+test('only approved papers and their actual matching original-file receipts are published', () => {
   assert.deepEqual(JSON.parse(JSON.stringify(data.records)), research.records);
-  assert.equal(data.records.length, 13);
-  assert.equal(new Set(data.records.map(r => r.id)).size, 13);
-  const excluded = new Set(['B1-V01', 'B1-V04', 'B2-V01', 'B2-V03']);
+  assert.equal(data.records.length, verification.counts.total);
+  assert.equal(new Set(data.records.map(r => r.id)).size, data.records.length);
+  assert.deepEqual(Array.from(data.records, r => r.sourceRecordId).sort(), [...verification.acceptedSourceRecordIds].sort());
+  const excluded = new Set(verification.excludedSourceRecordIds);
   for (const record of data.records) {
     assert.equal(record.reviewStatus, 'usable-source-paper-and-key');
     assert.equal(excluded.has(record.sourceRecordId), false);
-    assert.match(record.sourceRecordId, /^B[12]-V\d+$/);
-    for (const [url, hash] of [[record.paperURL, record.paperSHA256], [record.answerURL, record.answerSHA256]]) {
+    assert.match(record.sourceRecordId, /^B[1-4]-V\d+$/);
+    for (const [url, hash, format] of [[record.paperURL, record.paperSHA256, record.paperFormat], [record.answerURL, record.answerSHA256, record.answerFormat]]) {
       const receipt = receipts.get(url);
       assert.equal(receipt?.httpStatus, 200);
-      assert.equal(receipt?.kind, 'pdf');
+      assert.equal(receipt?.curlExitCode, 0);
+      assert.equal(receipt?.kind, format.toLowerCase());
       assert.equal(receipt?.sha256, hash);
       assert.match(hash, /^[a-f0-9]{64}$/);
       assert.ok(new URL(url).hostname.endsWith('.edu.tw'));
@@ -35,13 +39,11 @@ test('only the thirteen curated papers and their actual matching PDF receipts ar
   }
 });
 
-test('original exam years and missing editions are never relabelled or borrowed', () => {
-  assert.equal(data.records.filter(r => r.grade === 5).length, 7);
-  assert.equal(data.records.filter(r => r.grade === 6).length, 6);
-  assert.deepEqual([113, 114, 115].map(y => data.records.filter(r => r.sourceAcademicYear === y).length), [6, 6, 1]);
-  for (const p of ['hanlin', 'nanyi']) assert.equal(data.records.filter(r => bank.matches(r, { p })).length, 0);
-  assert.equal(data.records.filter(r => bank.matches(r, { s: 'sci' })).length, 0);
-  for (const g of ['7', '8', '9']) assert.equal(data.records.filter(r => bank.matches(r, { g })).length, 0);
+test('all original records, URLs, years and stable progress IDs survive the appended catalog', () => {
+  for (const record of original.records) assert.deepEqual(JSON.parse(JSON.stringify(data.records.find(r => r.id === record.id))), record);
+  assert.equal(data.records.filter(r => bank.matches(r, { g: '5', p: 'hanlin', s: 'sci', y: '113' })).length, 3);
+  assert.equal(data.records.filter(r => bank.matches(r, { g: '5', p: 'nanyi', s: 'sci', y: '114' })).length, 1);
+  for (const g of ['7', '9']) assert.equal(data.records.filter(r => bank.matches(r, { g })).length, 0);
   assert.equal(data.records.filter(r => bank.matches(r, { g: '5', s: 'math', m: 'a', y: '115' })).length, 1);
   assert.ok(data.records.every(r => r.curriculumUnitIds.length === 0));
 });
@@ -52,8 +54,19 @@ test('invalid and injected filters recover to valid selections without false mat
   assert.equal(f.s, 'math'); assert.equal(f.m, 'b');
   assert.equal(data.records.filter(r => bank.matches(r, f)).length, 0);
   const midterm = data.records.filter(r => bank.matches(r, { t: 'midterm' }));
+  const second = data.records.filter(r => bank.matches(r, { t: 'second' }));
   const final = data.records.filter(r => bank.matches(r, { t: 'final' }));
-  assert.equal(midterm.length + final.length, 13);
+  assert.equal(midterm.length + second.length + final.length, data.records.length);
+});
+
+test('three-assessment schools keep the second exam separate from the final and combined papers remain discoverable', () => {
+  const r = { grade: 8, subject: 'social', includedSubjects: ['history', 'geography', 'civics'], examRound: 2, assessmentsPerSemester: 3 };
+  assert.equal(bank.matches(r, { t: 'second', s: 'geo', g: '8' }), true);
+  assert.equal(bank.matches(r, { t: 'final' }), false);
+  assert.equal(bank.matches(r, { s: 'sci' }), false);
+  assert.equal(bank.period({ ...r, examRound: 3 }), 'final');
+  assert.equal(bank.period({ ...r, assessmentsPerSemester: 2 }), 'final');
+  assert.equal(bank.matches({ ...r, subject: 'geography', includedSubjects: [] }, { s: 'soc' }), true);
 });
 
 test('exam storage is isolated and completion requires a genuine opened-paper mark', () => {

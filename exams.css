@@ -48,6 +48,8 @@
 .exam-action .icon { width: 16px; height: 16px; }
 .exam-action:disabled { cursor: default; background: #F0EAE4; color: #766D65; border-color: #E5DBD1; font-weight: 400; }
 .exam-hint { font-size: .75rem; color: var(--muted); margin: 11px 0 0; }
+.exam-file-note { font-size: .8125rem; line-height: 1.8; color: #855438; overflow-wrap: anywhere; }
+.exam-extra-answer-link { margin-top: 10px; }
 .exam-answer { background: #FCEDDE; border: 1px solid #E6C9AB; border-radius: 12px; padding: 17px; margin-top: 18px; }
 .exam-answer h4 { margin: 0; font-size: 1rem; color: #93481F; display: flex; gap: 8px; align-items: center; }
 .exam-answer p { font-size: .8125rem; margin: 8px 0 12px; }

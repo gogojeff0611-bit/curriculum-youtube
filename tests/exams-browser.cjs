@@ -41,8 +41,8 @@ const K = 'yt108-exams-v1';
     await page.locator('[data-action="complete"]').first().waitFor({ state: 'visible' });
   }
   try {
-    await check('all thirteen curated papers keep original years and exact school URLs, with answers initially hidden', async page => {
-      assert.equal(await page.locator('.exam-card').count(), 13);
+    await check('all curated papers keep original years and exact school URLs, with answers initially hidden', async page => {
+      assert.equal(await page.locator('.exam-card').count(), data.records.length);
       assert.deepEqual(await page.locator('.exam-paper-link').evaluateAll(a => a.map(x => x.href)), data.records.map(r => r.paperURL));
       assert.deepEqual(await page.locator('.exam-year').allTextContents(), data.records.map(r => `原卷 ${r.sourceAcademicYear} 學年度`));
       assert.equal(await page.locator('.exam-answer-link').count(), 0);
@@ -74,21 +74,23 @@ const K = 'yt108-exams-v1';
     await check('filters isolate publishers, subjects, years and school levels; missing data stays explicit', async page => {
       for (const publisher of ['hanlin', 'nanyi']) {
         await choose(page, 'p', publisher);
-        assert.equal(await page.locator('.exam-card').count(), 0);
-        assert.equal(await page.locator('#exam-empty').isVisible(), true);
-        assert.doesNotMatch(await page.locator('#exam-count').textContent(), /已完成/);
+        assert.equal(await page.locator('.exam-card').count(), data.records.filter(r => r.publisher === publisher).length);
+        assert.equal(await page.locator('#exam-empty').isVisible(), false);
       }
       await page.locator('#exam-reset').click();
-      await choose(page, 's', 'sci'); assert.equal(await page.locator('.exam-card').count(), 0);
+      await choose(page, 's', 'sci'); assert.equal(await page.locator('.exam-card').count(), data.records.filter(r => r.subject === 'science').length);
       await page.locator('#exam-reset').click();
       await choose(page, 'g', '7'); assert.equal(await page.locator('.exam-card').count(), 0);
+      assert.equal(await page.locator('#exam-empty').isVisible(), true);
+      assert.doesNotMatch(await page.locator('#exam-count').textContent(), /已完成/);
       await page.locator('#exam-reset').click();
+      await choose(page, 'g', '5');
       await page.selectOption('#exam-year', '115');
       assert.equal(await page.locator('.exam-card').count(), 1);
       assert.match(await page.locator('.exam-school').textContent(), /明義/);
       await page.reload(); assert.equal(await page.locator('.exam-card').count(), 1);
       await page.locator('#exam-reset').click();
-      await choose(page, 'g', '6'); await choose(page, 'm', 'b'); await choose(page, 's', 'soc');
+      await choose(page, 'g', '6'); await choose(page, 'p', 'kangxuan'); await choose(page, 'm', 'b'); await choose(page, 's', 'soc');
       assert.equal(await page.locator('.exam-card').count(), 2);
       await choose(page, 't', 'final'); assert.equal(await page.locator('.exam-card').count(), 1);
     });
@@ -108,7 +110,7 @@ const K = 'yt108-exams-v1';
       for (const raw of ['null', '[]', '{broken', JSON.stringify({ ['kangxuan-' + data.records[0].id]: { completed: true } })]) {
         await page.evaluate(({ K, raw }) => localStorage.setItem(K, raw), { K, raw });
         await page.reload();
-        assert.equal(await page.locator('.exam-card').count(), 13);
+        assert.equal(await page.locator('.exam-card').count(), data.records.length);
         assert.equal(await page.locator('.exam-answer-link').count(), 0);
       }
       await page.addInitScript(() => {
