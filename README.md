@@ -37,6 +37,8 @@ npm run test:browser
 
 GitHub Actions 在功能分支、Pull Request 與 `main` 執行相同測試，並上傳 `browser-results` 截圖與結果。涵蓋所有課程的標題／頻道／時長／連結、舊紀錄保留、重新整理、多分頁同步、儲存錯誤處理、實際進度、鍵盤操作，以及 320、375、390、430、768、820、1024、1440px 寬度。這些為 Chromium 的裝置尺寸測試，不代表已在實體 iPhone／iPad 或 Safari 上測試。
 
+部署完成後，可在 Actions 的「Run workflow」將 `target` 選為 `production`，以正式 GitHub Pages 網址執行同一套測試，並下載該次正式網站截圖。測試使用隔離的瀏覽器資料，不會修改任何真實使用者的學習紀錄。
+
 ## 原始版本與資料核對
 
 原始 Commit：`e74297dc074332bda1d02529e4dab107c2c556cd`。原始版本保留在 `backup/pre-ui-redesign-20261202` 分支。

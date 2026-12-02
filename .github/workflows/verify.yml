@@ -5,12 +5,19 @@ on:
     branches: [main, feature/ui-redesign]
   pull_request:
     branches: [main]
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Website to verify
+        type: choice
+        options: [local, production]
+        default: local
 
 permissions:
   contents: read
 
 concurrency:
-  group: verify-${{ github.head_ref || github.ref }}
+  group: verify-${{ github.head_ref || github.ref }}-${{ inputs.target || 'local' }}
   cancel-in-progress: true
 
 jobs:
@@ -28,9 +35,11 @@ jobs:
       - run: npm test
       - name: Verify course interactions and responsive layouts
         env:
-          BASE_URL: http://127.0.0.1:3000/
+          BASE_URL: ${{ inputs.target == 'production' && 'https://gogojeff0611-bit.github.io/curriculum-youtube/' || 'http://127.0.0.1:3000/' }}
         run: |
-          npm run dev > /tmp/curriculum-server.log 2>&1 &
+          if [ "$BASE_URL" = 'http://127.0.0.1:3000/' ]; then
+            npm run dev > /tmp/curriculum-server.log 2>&1 &
+          fi
           node -e 'const check=async()=>{for(let attempt=0;attempt<30;attempt++){try{const response=await fetch(process.env.BASE_URL);if(response.ok)return;}catch{}await new Promise(resolve=>setTimeout(resolve,300));}throw new Error("Development server did not start");};check().catch(error=>{console.error(error);process.exit(1)});'
           npm run test:browser
       - name: Save browser results and screenshots
