@@ -8,7 +8,7 @@ const ExamBank = (() => {
     s: [['all', '全部'], ['math', '數學'], ['sci', '自然'], ['soc', '社會'], ['his', '歷史'], ['geo', '地理'], ['civ', '公民']],
     m: [['all', '全部'], ['a', '上學期'], ['b', '下學期']],
     y: [['all', '不限年份'], ['115', '115 學年度'], ['114', '114 學年度'], ['113', '113 學年度']],
-    t: [['all', '全部'], ['unit', '單元練習'], ['midterm', '期中／第一次'], ['final', '期末／第二次']]
+    t: [['all', '全部'], ['unit', '單元練習'], ['midterm', '期中／第一次'], ['second', '第二次（三次制）'], ['final', '期末／最後一次']]
   };
   const subjects = { math: 'math', sci: 'science', soc: 'social', his: 'history', geo: 'geography', civ: 'civics' };
   const isRecord = value => value !== null && typeof value === 'object' && !Array.isArray(value);
@@ -19,13 +19,19 @@ const ExamBank = (() => {
   function period(record) {
     if (record.examType === 'midterm') return 'midterm';
     if (record.examType === 'unit') return 'unit';
+    if (record.examRound && record.assessmentsPerSemester) {
+      if (record.examRound === record.assessmentsPerSemester) return 'final';
+      return record.examRound === 2 ? 'second' : 'midterm';
+    }
     return record.examLabel.includes('第二次') ? 'final' : 'midterm';
   }
   function matches(record, filters) {
     const f = normalizeFilters(filters);
     return (f.g === 'all' || String(record.grade) === f.g)
       && (f.p === 'all' || record.publisher === f.p)
-      && (f.s === 'all' || record.subject === subjects[f.s])
+      && (f.s === 'all' || record.subject === subjects[f.s]
+        || record.includedSubjects?.includes(subjects[f.s])
+        || (f.s === 'soc' && ['history', 'geography', 'civics'].includes(record.subject)))
       && (f.m === 'all' || record.semester === f.m)
       && (f.y === 'all' || String(record.sourceAcademicYear) === f.y)
       && (f.t === 'all' || period(record) === f.t);
