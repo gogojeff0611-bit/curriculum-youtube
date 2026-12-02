@@ -174,6 +174,11 @@ h2, h3, p { overflow-wrap: anywhere; }
 .empty-channel { padding: 18px 12px; border: 1px dashed #DDD4CA; border-radius: 10px; font-size: .8125rem; color: var(--muted); text-align: center; }
 .course-note { display: flex; align-items: flex-start; gap: 7px; font-size: .75rem; color: var(--muted); margin: 20px 2px 8px; line-height: 1.8; }
 .course-note .icon { width: 17px; height: 17px; margin-top: 3px; color: var(--green-dark); }
+.exam-entry { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 15px 18px; margin-top: 18px; border: 1px solid #EAD3BC; border-radius: 12px; background: #FFF4E7; text-decoration: none; color: #93461C; font-size: .875rem; }
+.exam-entry:hover { background: #FBE9D5; }
+.exam-entry strong { font-weight: 600; }
+.exam-entry small { display: block; color: #77614E; font-size: .75rem; margin-top: 2px; }
+.exam-entry > span:last-child { flex-shrink: 0; }
 .noscript-note { padding: 24px; background: white; border: 1px solid var(--line); border-radius: 12px; }
 .site-footer { max-width: 1224px; margin: 44px auto 0; padding: 0 24px 28px; color: var(--muted); }
 .footer-top { display: flex; align-items: center; gap: 20px; padding: 26px 0 14px; border-top: 1px solid #EAE1D7; font-size: .75rem; }
@@ -203,13 +208,12 @@ h2, h3, p { overflow-wrap: anywhere; }
   .unit summary { padding-right: 16px; gap: 10px; }
 }
 @media (max-width: 767px) {
-  .header-inner { min-height: 74px; padding: 0 20px; }
+  .header-inner { min-height: 74px; padding: 12px 20px 6px; flex-wrap: wrap; gap: 4px; }
   .brand { font-size: 1rem; gap: 9px; }
   .brand-mark { width: 38px; height: 38px; border-radius: 11px; }
   .brand-mark .icon { width: 24px; height: 24px; }
   .brand small { font-size: .6875rem; }
-  .header-nav { font-size: .8125rem; gap: 16px; }
-  .header-nav .nav-course { display: none; }
+  .header-nav { width: 100%; justify-content: space-between; font-size: .8125rem; gap: 10px; }
   .page-shell { padding: 20px 20px 0; }
   .hero { padding: 28px; min-height: 264px; border-radius: 20px; }
   .hero h1 { font-size: 2rem; }

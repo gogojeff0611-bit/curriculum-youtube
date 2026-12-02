@@ -1,0 +1,90 @@
+:root { --orange: #B45320; --orange-dark: #984318; --orange-pale: #F9E8D8; --background: #FAF6F0; --card: #FFFCF8; --ink: #443A33; --muted: #706258; --line: #E5D6C6; }
+.exam-page .site-header { background: #FFFCF8; }
+.exam-page .brand-mark { background: #F97316; }
+.header-nav [aria-current="page"] { color: var(--orange-dark); box-shadow: inset 0 -3px var(--orange); }
+.exam-shell { padding-bottom: 4px; }
+.exam-hero { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 30px 38px; border: 1px solid #EFDBC8; border-radius: 22px; background: #F7E7D5; }
+.exam-eyebrow { font-size: .8125rem; color: var(--muted); }
+.exam-hero h1 { font-size: 2.25rem; line-height: 1.4; margin: 7px 0 10px; color: #8F421C; letter-spacing: .015em; }
+.exam-hero p { margin: 0; font-size: .9375rem; }
+.exam-hero-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.exam-hero-tags span { padding: 3px 10px; background: #FFFCF890; border: 1px solid #E6CBB3; border-radius: 6px; font-size: .75rem; color: #75553D; }
+.exam-hero-art { width: 205px; max-width: 25%; height: auto; color: #B96D3D; }
+.exam-filters { padding: 26px; background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow); border-radius: 19px; margin-top: 25px; display: grid; grid-template-columns: 1fr 1fr; gap: 18px 26px; }
+.exam-filter { display: grid; grid-template-columns: 66px minmax(0, 1fr); align-items: start; gap: 10px; min-width: 0; }
+.exam-filter h2, .exam-filter > label { font-size: .875rem; font-weight: 600; margin: 0; padding-top: 10px; white-space: nowrap; }
+.exam-choices { display: flex; flex-wrap: wrap; gap: 7px; min-width: 0; }
+.exam-choices button, .exam-filter select { min-height: 44px; padding: 9px 11px; font-size: .875rem; border: 1px solid #DDCCBB; border-radius: 10px; color: #665449; background: #FFFCF8; }
+.exam-choices button:hover { background: #FCF0E4; border-color: #C78D66; }
+.exam-choices button[aria-pressed="true"] { color: #833A18; border-color: #C17E51; background: #F9DDC5; font-weight: 650; }
+.exam-filter select { width: 100%; font: inherit; font-size: .875rem; }
+.exam-filter-foot { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 6px; border-top: 1px solid #F1E7DD; }
+.exam-filter-foot p { margin: 0; font-size: .8125rem; color: var(--muted); }
+.exam-filter-foot button { flex-shrink: 0; min-height: 44px; background: transparent; border: 0; color: #97471F; padding: 8px 0 8px 10px; text-decoration: underline; text-underline-offset: 4px; font-size: .875rem; }
+.exam-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); list-style: none; padding: 18px 24px; margin: 24px 0 29px; background: #F7EBDD; border: 1px solid #EDD7C2; border-radius: 14px; gap: 12px; }
+.exam-steps li { display: flex; align-items: center; justify-content: center; gap: 10px; font-weight: 600; font-size: .9375rem; color: #8B4E29; }
+.exam-steps li + li { border-left: 1px solid #E5CEB8; }
+.exam-steps .icon { width: 23px; height: 23px; }
+.exam-results-heading { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 20px; }
+.exam-results-heading h2 { font-size: 1.55rem; margin: 4px 0; }
+.exam-results-heading p { margin: 0; font-size: .875rem; color: var(--muted); }
+.exam-count-icon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: #F3E5D6; color: #A46F48; flex-shrink: 0; }
+.exam-count-icon .icon { width: 25px; height: 25px; }
+.exam-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 20px; }
+.exam-card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 24px; min-width: 0; box-shadow: var(--shadow); }
+.exam-card.is-complete { border-color: #CFAD8C; }
+.exam-card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.exam-year { font-size: .75rem; font-weight: 650; border-radius: 6px; padding: 3px 9px; background: #F7E7D5; color: #8C451F; }
+.exam-state { font-size: .75rem; color: var(--muted); }
+.exam-card h3 { font-size: 1.1875rem; line-height: 1.6; margin: 14px 0 5px; }
+.exam-school { font-size: .8125rem; color: var(--muted); margin: 0 0 15px; }
+.exam-badges { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 18px; }
+.exam-badges span { font-size: .75rem; color: #785A43; background: #F7F0E8; padding: 3px 8px; border-radius: 5px; }
+.exam-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.exam-action { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 46px; border: 1px solid #B8835D; border-radius: 10px; padding: 10px 15px; text-decoration: none; font-size: .875rem; font-weight: 600; background: #FFF6ED; color: #91471F; }
+.exam-action:hover { background: #F8E3CF; }
+.exam-action.primary { background: #A94E20; border-color: #A94E20; color: white; }
+.exam-action.primary:hover { background: #8F3F1A; }
+.exam-action .icon { width: 16px; height: 16px; }
+.exam-action:disabled { cursor: default; background: #F0EAE4; color: #766D65; border-color: #E5DBD1; font-weight: 400; }
+.exam-hint { font-size: .75rem; color: var(--muted); margin: 11px 0 0; }
+.exam-answer { background: #FCEDDE; border: 1px solid #E6C9AB; border-radius: 12px; padding: 17px; margin-top: 18px; }
+.exam-answer h4 { margin: 0; font-size: 1rem; color: #93481F; display: flex; gap: 8px; align-items: center; }
+.exam-answer p { font-size: .8125rem; margin: 8px 0 12px; }
+.exam-retry { margin-top: 10px; display: block; min-height: 44px; padding: 8px 0; background: none; border: 0; color: #855438; text-decoration: underline; text-underline-offset: 4px; font-size: .8125rem; }
+.exam-source { border-top: 1px solid #EEE3D8; margin-top: 19px; padding-top: 3px; font-size: .8125rem; color: #756252; }
+.exam-source summary { min-height: 44px; padding: 10px 0; }
+.exam-source p { font-size: .8125rem; line-height: 1.9; margin: 7px 0; }
+.exam-source ul { padding-left: 20px; margin: 0 0 8px; }
+.exam-source a { display: inline-block; min-height: 44px; padding: 7px 0; color: #93451C; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.exam-empty { text-align: center; padding: 46px 20px; background: var(--card); border: 1px dashed #D8BFA6; border-radius: 18px; }
+.exam-empty > .icon { width: 46px; height: 46px; color: #B97E50; }
+.exam-empty h3 { font-size: 1.125rem; margin: 12px 0 9px; }
+.exam-empty p { font-size: .875rem; line-height: 1.9; color: var(--muted); }
+.exam-save-note { display: flex; align-items: flex-start; gap: 9px; margin: 25px 2px 0; color: var(--muted); font-size: .8125rem; }
+.exam-save-note .icon { margin-top: 3px; color: #A57350; }
+.exam-save-note p { margin: 0; }
+@media (max-width: 1023px) { .exam-filters { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 767px) {
+  .exam-hero { position: relative; padding: 25px 22px; min-height: 210px; overflow: hidden; border-radius: 18px; }
+  .exam-hero h1 { font-size: 1.75rem; max-width: 240px; }
+  .exam-hero h1 span { display: block; white-space: nowrap; }
+  .exam-hero p { max-width: 230px; font-size: .875rem; }
+  .exam-hero-art { position: absolute; right: -35px; bottom: 16px; width: 150px; max-width: none; opacity: .17; pointer-events: none; }
+  .exam-hero > div { position: relative; z-index: 1; }
+  .exam-filters { margin-top: 20px; padding: 20px 16px; gap: 16px; }
+  .exam-filter { grid-template-columns: 60px minmax(0, 1fr); gap: 8px; }
+  .exam-choices { gap: 6px; }
+  .exam-choices button { padding: 9px 10px; }
+  .exam-filter-foot { align-items: flex-start; gap: 10px; }
+  .exam-filter-foot p { font-size: .75rem; padding-top: 9px; }
+  .exam-steps { gap: 5px; padding: 14px 7px; margin: 20px 0 24px; }
+  .exam-steps li { flex-direction: column; gap: 5px; font-size: .75rem; }
+  .exam-steps .icon { width: 20px; height: 20px; }
+  .exam-list { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .exam-card { padding: 20px 18px; border-radius: 16px; }
+  .exam-card h3 { font-size: 1.0625rem; }
+  .exam-actions .exam-action { flex: 1; padding: 10px 9px; }
+  .exam-answer { padding: 15px; }
+  .exam-answer .exam-action { width: 100%; }
+}

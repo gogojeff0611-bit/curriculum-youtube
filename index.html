@@ -15,11 +15,11 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=exams1">
   <script src="curriculum-data.js" defer></script>
   <script src="edition-data.js" defer></script>
   <script src="catalog-core.js" defer></script>
-  <script src="app.js" defer></script>
+  <script src="app.js?v=exams1" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#courses">跳到課程單元</a>
@@ -43,6 +43,7 @@
       </a>
       <nav class="header-nav" aria-label="主要導覽">
         <a class="nav-course" href="#learning">探索課程</a>
+        <a class="nav-exams" href="exams.html">考試題庫</a>
         <a href="#progress"><svg class="icon"><use href="#i-chart"/></svg>學習進度</a>
       </nav>
     </div>
@@ -118,6 +119,7 @@
         <section id="courses" aria-labelledby="course-title" tabindex="-1">
           <div class="course-heading"><div><div class="section-eyebrow">準備好了嗎？一起開始吧</div><h2 id="course-title">課程單元</h2><p id="sum"></p></div><span class="course-symbol" aria-hidden="true"><svg class="icon"><use href="#i-leaf"/></svg></span></div>
           <div id="edition-notice" class="edition-notice" hidden></div>
+          <a class="exam-entry" id="exam-link" href="exams.html"><span><strong>學會之後，練習一下。</strong><small>找這個年級、科目與學期的考古題</small></span><span>前往題庫 →</span></a>
           <div class="list-toolbar"><span><svg class="icon"><use href="#i-book"/></svg>依單元探索學習影片</span><div><button type="button" id="expand-all">全部展開</button><span class="toolbar-divider" aria-hidden="true"></span><button type="button" id="collapse-all">全部收合</button></div></div>
           <div id="list"></div>
           <p class="course-note"><svg class="icon"><use href="#i-check"/></svg>影片看完勾「已看」；學會了，再勾選單元旁的完成標記。</p>
