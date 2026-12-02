@@ -133,6 +133,34 @@ fs.mkdirSync(output, { recursive: true });
       assert.match(await page.locator('#all-progress').textContent(), /44／1,190/);
     });
 
+    await check('a repeated original YouTube ID shares its mark across courses without inflating the overall count', async page => {
+      const firstAppearance = new Map();
+      let repeated;
+      for (const [key, course] of Object.entries(data.D)) {
+        for (const video of Object.values(course.v).flat()) {
+          if (firstAppearance.has(video[0]) && firstAppearance.get(video[0]) !== key) {
+            repeated = { id: video[0], keys: [firstAppearance.get(video[0]), key] };
+            break;
+          }
+          firstAppearance.set(video[0], key);
+        }
+        if (repeated) break;
+      }
+      assert.ok(repeated, 'use an actual repeated ID from the original curriculum');
+      for (const [index, key] of repeated.keys.entries()) {
+        const [, grade, semester, subject] = key.match(/^g(\d)([ab])-(.+)$/);
+        await page.locator(`#g [data-value="${grade}"]`).click();
+        await page.locator(`#s [data-value="${subject}"]`).click();
+        await page.locator(`#m [data-value="${semester}"]`).click();
+        await page.locator('#expand-all').click();
+        const inputs = page.locator(`[data-k="v:${repeated.id}"]`);
+        if (index === 0) await inputs.first().check();
+        for (const input of await inputs.all()) assert.equal(await input.isChecked(), true);
+        assert.equal(Number(await page.locator('#watched-count').textContent()), Object.values(data.D[key].v).flat().filter(video => video[0] === repeated.id).length);
+        assert.match(await page.locator('#all-progress').textContent(), /1／1,190/);
+      }
+    });
+
     await check('cross-tab changes update progress without losing expansion or marks', async (page, context) => {
       const second = await context.newPage();
       await second.goto(baseURL);
