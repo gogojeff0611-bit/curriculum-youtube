@@ -1,0 +1,14 @@
+{
+  "name": "curriculum-youtube",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A buildless curriculum and YouTube learning platform",
+  "scripts": {
+    "dev": "node scripts/serve.cjs",
+    "test": "node --test tests/data.test.cjs",
+    "test:browser": "node tests/browser.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}
