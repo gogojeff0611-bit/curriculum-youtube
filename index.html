@@ -17,6 +17,8 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script src="curriculum-data.js" defer></script>
+  <script src="edition-data.js" defer></script>
+  <script src="catalog-core.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body id="top">
@@ -83,6 +85,11 @@
           <div class="section-eyebrow">找到你的學習起點</div>
           <h2 id="filter-title">選擇學習內容</h2>
           <div class="filter-field"><h3 id="grade-label">年級</h3><div id="g" class="choice-grid grade-choices" role="group" aria-labelledby="grade-label"></div></div>
+          <div id="edition-filters" hidden>
+            <div class="filter-field"><h3 id="edition-label">學年度</h3><div id="e" class="choice-grid edition-choices" role="group" aria-labelledby="edition-label"></div></div>
+            <div class="filter-field" id="publisher-field" hidden><h3 id="publisher-label">出版社</h3><div id="p" class="choice-grid publisher-choices" role="group" aria-labelledby="publisher-label"></div></div>
+            <p id="edition-filter-note" class="edition-filter-note"></p>
+          </div>
           <div class="filter-field"><h3 id="subject-label">科目</h3><div id="s" class="choice-grid subject-choices" role="group" aria-labelledby="subject-label"></div></div>
           <div class="filter-field"><h3 id="semester-label">學期</h3><div id="m" class="choice-grid semester-choices" role="group" aria-labelledby="semester-label"></div></div>
         </section>
@@ -110,6 +117,7 @@
 
         <section id="courses" aria-labelledby="course-title" tabindex="-1">
           <div class="course-heading"><div><div class="section-eyebrow">準備好了嗎？一起開始吧</div><h2 id="course-title">課程單元</h2><p id="sum"></p></div><span class="course-symbol" aria-hidden="true"><svg class="icon"><use href="#i-leaf"/></svg></span></div>
+          <div id="edition-notice" class="edition-notice" hidden></div>
           <div class="list-toolbar"><span><svg class="icon"><use href="#i-book"/></svg>依單元探索學習影片</span><div><button type="button" id="expand-all">全部展開</button><span class="toolbar-divider" aria-hidden="true"></span><button type="button" id="collapse-all">全部收合</button></div></div>
           <div id="list"></div>
           <p class="course-note"><svg class="icon"><use href="#i-check"/></svg>影片看完勾「已看」；學會了，再勾選單元旁的完成標記。</p>

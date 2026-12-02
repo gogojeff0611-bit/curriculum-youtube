@@ -219,7 +219,7 @@ fs.mkdirSync(output, { recursive: true });
         await page.locator('#expand-all').click();
         const dimensions = await page.evaluate(() => ({
           width: innerWidth, scroll: document.documentElement.scrollWidth,
-          smallFilters: [...document.querySelectorAll('.choice-grid button')].filter(el => el.getBoundingClientRect().height < 44).length,
+          smallFilters: [...document.querySelectorAll('.choice-grid button')].filter(el => el.getClientRects().length && el.getBoundingClientRect().height < 44).length,
           outside: [...document.querySelectorAll('.video, .unit, .progress-card, .filter-card, .channel-heading, .header-nav')].filter(el => {
             const rect = el.getBoundingClientRect();
             return rect.width && (rect.left < -1 || rect.right > innerWidth + 1);
