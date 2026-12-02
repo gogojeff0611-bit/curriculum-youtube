@@ -106,6 +106,60 @@ const K = 'yt108-exams-v1';
       assert.equal(await page.evaluate(() => localStorage.getItem('yt108-progress-v1')), null);
       await second.close();
     });
+    await check('junior-high rounds, merged subjects and full question supplements are labelled and filtered correctly', async page => {
+      await choose(page, 'g', '8'); await choose(page, 'p', 'kangxuan'); await choose(page, 's', 'math');
+      await choose(page, 'm', 'a'); await choose(page, 't', 'second');
+      assert.equal(await page.locator('.exam-card').count(), 1);
+      assert.match(await page.locator('.exam-card h3').textContent(), /^國二數學/);
+      assert.match(await page.locator('.exam-card h3').textContent(), /第二次段考/);
+      assert.equal(await page.locator('.exam-extra-paper-link').count(), 1, 'calculation questions in the blank answer sheet are available before completion');
+      assert.equal(await page.locator('.exam-answer-link').count(), 0);
+      await choose(page, 't', 'final');
+      assert.ok((await page.locator('.exam-card h3').allTextContents()).every(title => title.includes('第三次')));
+      const combined = data.records.find(r => r.grade === 8 && r.sourceRecordIds);
+      for (const subject of ['his', 'geo', 'civ']) {
+        await page.goto(examURL + `?g=8&p=${combined.publisher}&s=${subject}&m=${combined.semester}&y=${combined.sourceAcademicYear}`);
+        assert.equal(await page.locator(`[data-exam-id="${combined.id}"]`).count(), 1);
+      }
+      const zip = data.records.find(r => r.paperFormat === 'ZIP');
+      await page.goto(examURL + '?g=8&p=kangxuan&s=math&y=115');
+      assert.match(await page.locator(`[data-exam-id="${zip.id}"] .exam-badges`).textContent(), /ZIP/);
+      assert.match(await page.locator(`[data-exam-id="${zip.id}"]`).textContent(), /解壓/);
+      assert.equal(await page.locator('.exam-answer-link').count(), 0);
+      await openFirst(page); await page.locator('[data-action="complete"]').first().click();
+      assert.match(await page.locator('.exam-answer').textContent(), /答案\/115181數a\.pdf/);
+    });
+    await check('appended publisher records preserve prior exam completion and unknown saved marks', async page => {
+      const original = data.records[0];
+      const saved = { [`${original.publisher}-${original.id}`]: { opened: true, completed: true }, 'future-safe-record': { opened: true, completed: true } };
+      await page.evaluate(({ K, saved }) => localStorage.setItem(K, JSON.stringify(saved)), { K, saved });
+      await page.reload();
+      assert.equal(await page.locator(`[data-exam-id="${original.id}"] .exam-answer-link`).count(), 1);
+      await choose(page, 'p', 'hanlin');
+      assert.equal(await page.locator('.exam-answer-link').count(), 0);
+      await openFirst(page); await page.locator('[data-action="complete"]').first().click();
+      const after = await page.evaluate(K => JSON.parse(localStorage.getItem(K)), K);
+      for (const [key, mark] of Object.entries(saved)) assert.deepEqual(after[key], mark);
+      await choose(page, 'p', 'kangxuan');
+      assert.equal(await page.locator(`[data-exam-id="${original.id}"] .exam-answer-link`).count(), 1);
+    });
+    await check('Chinese filters select the reviewed elementary papers and keep absent 115 material empty', async page => {
+      await choose(page, 's', 'chi');
+      assert.equal(await page.locator('.exam-card').count(), 11);
+      assert.ok((await page.locator('.exam-card h3').allTextContents()).every(title => title.includes('國語')));
+      await page.selectOption('#exam-year', '115');
+      assert.equal(await page.locator('.exam-card').count(), 0);
+      assert.equal(await page.locator('#exam-empty').isVisible(), true);
+      await page.selectOption('#exam-year', '114'); await choose(page, 'g', '5'); await choose(page, 'm', 'b');
+      assert.equal(await page.locator('.exam-card').count(), 2);
+      await choose(page, 't', 'final');
+      assert.equal(await page.locator('.exam-card').count(), 1);
+      assert.equal(await page.locator('.exam-card').getAttribute('data-exam-id'), 'hses-114-g5b-chinese-assessment2');
+      await page.locator('.exam-source summary').click();
+      await openFirst(page); await page.locator('[data-action="complete"]').click();
+      assert.match(await page.locator('.exam-answer').textContent(), /表頭誤印/);
+      await page.screenshot({ path: path.join(output, 'exams-chinese-answer.png'), fullPage: true });
+    });
     await check('malformed records and denied storage keep exams usable with honest save status', async page => {
       for (const raw of ['null', '[]', '{broken', JSON.stringify({ ['kangxuan-' + data.records[0].id]: { completed: true } })]) {
         await page.evaluate(({ K, raw }) => localStorage.setItem(K, raw), { K, raw });
@@ -151,14 +205,14 @@ const K = 'yt108-exams-v1';
         assert.equal(layout.short, 0, `${width}px small touch target`);
       }
       await page.screenshot({ path: path.join(output, 'exams-desktop-overview.png') });
-      await page.selectOption('#exam-year', '115');
+      await choose(page, 'g', '8'); await page.selectOption('#exam-year', '115');
       for (const [name, width, height] of [['iphone', 390, 844], ['ipad', 820, 1180]]) {
         await page.setViewportSize({ width, height });
         await page.screenshot({ path: path.join(output, `exams-${name}.png`), fullPage: true });
       }
       await page.setViewportSize({ width: 1440, height: 1100 });
       await openFirst(page); await page.locator('[data-action="complete"]').first().click();
-      await page.locator('.exam-card').scrollIntoViewIfNeeded();
+      await page.locator('.exam-card').first().scrollIntoViewIfNeeded();
       await page.screenshot({ path: path.join(output, 'exams-answer.png') });
     });
   } finally {

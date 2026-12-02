@@ -47,6 +47,7 @@
       ${record.paperLocationNote ? `<p class="exam-file-note">${esc(record.paperLocationNote)}</p>` : ''}
       <div class="exam-actions"><a class="exam-action primary exam-paper-link" id="paper-${id}" data-action="open" data-id="${id}" href="${esc(record.paperURL)}" target="_blank" rel="noopener noreferrer" aria-label="開啟試卷：${esc(record.title)}（${paperFormat}，新分頁開啟）">${icon('file')}開啟試卷練習</a>
       ${mark.completed ? '' : `<button class="exam-action" id="complete-${id}" type="button" data-action="complete" data-id="${id}" ${mark.opened ? '' : 'disabled'}>完成練習</button>`}</div>
+      ${(record.additionalPaperFiles || []).map(file => `<a class="exam-action exam-extra-paper-link" href="${esc(file.url)}" data-action="open" data-id="${id}" target="_blank" rel="noopener noreferrer">${esc(file.label)} ${icon('external')}</a>`).join('')}
       ${mark.completed ? '' : `<p class="exam-hint">${mark.opened ? '練習完成後，點選「完成練習」查看解答。' : '先開啟試卷，練習完成後再查看解答。'}</p>`}${answer}
       <details class="exam-source"><summary>試卷主題與來源</summary><p>${esc(record.observedTopics)}</p>
       <p>請依老師公布的完整範圍選用；尚未完成115課程逐單元對照。</p>
@@ -108,7 +109,9 @@
     if (event.key === ExamBank.STORAGE_KEY || event.key === null) { marks = readMarks(); render(); }
   });
   $('catalog-size').textContent = `${records.length} 份附解答試卷`;
-  $('catalog-source-summary').textContent = `目前${records.length}份試卷來自學校公開原始檔，附相符的校方解答；來源與版本表列於各試卷卡片。`;
-  $('catalog-reviewed-date').textContent = EXAM_BANK_DATA.reviewedAt.replaceAll('-', '/');
+  const sourceSummary = $('catalog-source-summary');
+  const reviewedDate = $('catalog-reviewed-date');
+  if (sourceSummary) sourceSummary.textContent = `目前${records.length}份試卷來自學校公開原始檔，附相符的校方解答；來源與版本表列於各試卷卡片。`;
+  if (reviewedDate) reviewedDate.textContent = EXAM_BANK_DATA.reviewedAt.replaceAll('-', '/');
   render();
 })();

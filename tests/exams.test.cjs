@@ -16,12 +16,12 @@ test('only approved papers and their actual matching original-file receipts are 
   assert.deepEqual(JSON.parse(JSON.stringify(data.records)), research.records);
   assert.equal(data.records.length, verification.counts.total);
   assert.equal(new Set(data.records.map(r => r.id)).size, data.records.length);
-  assert.deepEqual(Array.from(data.records, r => r.sourceRecordId).sort(), [...verification.acceptedSourceRecordIds].sort());
+  assert.deepEqual(Array.from(data.records).flatMap(r => Array.from(r.sourceRecordIds || [r.sourceRecordId])).sort(), [...verification.acceptedSourceRecordIds].sort());
   const excluded = new Set(verification.excludedSourceRecordIds);
   for (const record of data.records) {
     assert.equal(record.reviewStatus, 'usable-source-paper-and-key');
     assert.equal(excluded.has(record.sourceRecordId), false);
-    assert.match(record.sourceRecordId, /^B[1-4]-V\d+$/);
+    assert.match(record.sourceRecordId, /^B[1-5]-V\d+$/);
     for (const [url, hash, format] of [[record.paperURL, record.paperSHA256, record.paperFormat], [record.answerURL, record.answerSHA256, record.answerFormat]]) {
       const receipt = receipts.get(url);
       assert.equal(receipt?.httpStatus, 200);
@@ -36,6 +36,27 @@ test('only approved papers and their actual matching original-file receipts are 
     assert.equal(record.answerAIGenerated, false);
     assert.equal(record.hasFullExplanation, false);
     assert.equal(record.structuredQuestionsAvailable, false);
+    for (const file of [...(record.additionalPaperFiles || []), ...(record.additionalAnswerFiles || [])]) {
+      assert.equal(receipts.get(file.url)?.httpStatus, 200);
+      assert.equal(receipts.get(file.url)?.sha256, file.sha256);
+    }
+  }
+});
+
+test('archive members and merged social papers identify real distinct question files without duplicate cards', () => {
+  const members = JSON.parse(fs.readFileSync(path.join(root, 'research/exam-bank/audit-receipts.json'), 'utf8')).archiveMembers || [];
+  const fingerprints = new Set();
+  for (const r of data.records) {
+    const fingerprint = r.paperContentSHA256 || r.paperSHA256;
+    assert.equal(fingerprints.has(fingerprint), false, r.id);
+    fingerprints.add(fingerprint);
+    if (r.paperFormat === 'ZIP') for (const role of ['paper', 'answer']) {
+      const member = members.find(m => m.archiveURL === r[role + 'URL'] && m.memberPath === r[role + 'ArchivePath']);
+      assert.equal(member?.sha256, r[role + 'ContentSHA256']);
+      assert.equal(member?.kind, 'pdf');
+      assert.ok(r[role + 'LocationNote']);
+    }
+    if (r.sourceRecordIds) assert.ok(r.subject === 'social' && r.includedSubjects.length === 3);
   }
 });
 
@@ -67,6 +88,17 @@ test('three-assessment schools keep the second exam separate from the final and 
   assert.equal(bank.period({ ...r, examRound: 3 }), 'final');
   assert.equal(bank.period({ ...r, assessmentsPerSemester: 2 }), 'final');
   assert.equal(bank.matches({ ...r, subject: 'geography', includedSubjects: [] }, { s: 'soc' }), true);
+});
+
+test('Chinese papers retain their verified years and publishers while known mismatched or incomplete files are excluded', () => {
+  const papers = Array.from(data.records).filter(r => bank.matches(r, { s: 'chi' }));
+  assert.equal(papers.length, 11);
+  assert.ok(papers.every(r => r.subject === 'chinese' && [113, 114].includes(r.sourceAcademicYear)));
+  assert.deepEqual(papers.filter(r => r.publisher === 'hanlin').map(r => r.sourceRecordId), ['B5-V02', 'B5-V04', 'B5-V06', 'B5-V08', 'B5-V09', 'B5-V13', 'B5-V15']);
+  for (const id of ['B5-V07', 'B5-V10', 'B5-V11', 'B5-V14', 'B5-V16']) assert.ok(!data.records.some(r => r.sourceRecordId === id));
+  assert.equal(data.records.filter(r => bank.matches(r, { g: '5', s: 'chi', y: '115' })).length, 0);
+  assert.equal(bank.period(data.records.find(r => r.sourceRecordId === 'B4-V01')), 'second');
+  assert.equal(bank.period(data.records.find(r => r.sourceRecordId === 'B4-V02')), 'final');
 });
 
 test('exam storage is isolated and completion requires a genuine opened-paper mark', () => {
