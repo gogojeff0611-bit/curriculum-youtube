@@ -1,0 +1,813 @@
+{
+  "reviewedAt": "2026-12-02",
+  "counts": {
+    "courseCategories": 12,
+    "verifiedOutlines": 64,
+    "unitsWithVideos": 38,
+    "publishedVideoEntries": 75,
+    "uniquePublishedVideos": 75,
+    "unitsAwaitingVideos": 26
+  },
+  "libraryFiles": {
+    "status": "not-accessible-in-this-chat",
+    "names": [
+      "115_kangxuan_g5g6_units.csv",
+      "115_kangxuan_g5g6_units.json",
+      "kangxuan_115_audit.csv",
+      "kangxuan_115_audit.json",
+      "kangxuan_115_gaps.csv",
+      "kangxuan_115_handoff.zip"
+    ]
+  },
+  "evidence": {
+    "officialMetadataRun": "https://github.com/gogojeff0611-bit/curriculum-youtube/actions/runs/46873985548",
+    "metadataCandidates": 77,
+    "metadataVerified": 77,
+    "notPublishedCandidates": [
+      "b3wrcav4VC4",
+      "QiyTL2nVq-M"
+    ],
+    "selection": "Only directly watchable teaching explanations, with explicit subsection mappings. Game walkthroughs, search results, playlists and resource homepages are excluded."
+  },
+  "limitations": [
+    "Publisher/year checks rely on the cited public school plans and platform mappings; the publisher e-book portal requires teacher authentication for some material.",
+    "School-plan headings determine the displayed subsection order; platform videos may use a different order.",
+    "Most published units currently have only one verified teaching channel and incomplete subsection coverage.",
+    "Some videos were uploaded before 115; original upload dates are retained and no recording year is relabeled.",
+    "Hanlin and Nanyi remain placeholders with isolated storage."
+  ],
+  "gaps": [
+    {
+      "course": "115:kangxuan:g5a-math",
+      "unitId": "kx115-g5a-math-u01",
+      "unit": "多位小數與加減",
+      "verifiedVideos": 3,
+      "verifiedChannels": 2,
+      "additionalChannelsNeeded": 0,
+      "subsectionsWithoutVideos": [
+        "小數的大小比較",
+        "多位小數的加減"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5a-math",
+      "unitId": "kx115-g5a-math-u02",
+      "unit": "因數與公因數",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "因數"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5a-math",
+      "unitId": "kx115-g5a-math-u03",
+      "unit": "倍數與公倍數",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "判別 2、5、10 的倍數"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5a-math",
+      "unitId": "kx115-g5a-math-u04",
+      "unit": "擴分、約分與通分",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "約分",
+        "通分和分數的大小比較"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5a-math",
+      "unitId": "kx115-g5a-math-u05",
+      "unit": "多邊形與扇形",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "三角形的邊長關係",
+        "三角形和四邊形的內角和"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5a-math",
+      "unitId": "kx115-g5a-math-u06",
+      "unit": "異分母分數的加減",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "異分母分數的減法"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5a-math",
+      "unitId": "kx115-g5a-math-u07",
+      "unit": "線對稱圖形",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "對稱點、對稱邊和對稱角",
+        "繪製線對稱圖形"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5a-math",
+      "unitId": "kx115-g5a-math-u08",
+      "unit": "整數四則運算",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "多步驟問題",
+        "分配律"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5a-math",
+      "unitId": "kx115-g5a-math-u09",
+      "unit": "面積",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "三角形的面積",
+        "梯形的面積"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5a-math",
+      "unitId": "kx115-g5a-math-u10",
+      "unit": "柱體、錐體和球",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "角柱和角錐的構成要素",
+        "面與面的關係",
+        "柱體和錐體的展開圖"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5b-math",
+      "unitId": "kx115-g5b-math-u01",
+      "unit": "體積",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "認識 1 立方公尺"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5b-math",
+      "unitId": "kx115-g5b-math-u02",
+      "unit": "分數的計算",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "分數×分數",
+        "被乘數、乘數與積的關係"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5b-math",
+      "unitId": "kx115-g5b-math-u03",
+      "unit": "容積",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "容量和容積的關係",
+        "不規則物體的體積"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5b-math",
+      "unitId": "kx115-g5b-math-u04",
+      "unit": "小數的乘法",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "整數的小數倍",
+        "小數的小數倍"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5b-math",
+      "unitId": "kx115-g5b-math-u05",
+      "unit": "大數與折線圖",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "數的十進位結構"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5b-math",
+      "unitId": "kx115-g5b-math-u06",
+      "unit": "整數、小數除以整數",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "小數÷整數",
+        "分數化為小數"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5b-math",
+      "unitId": "kx115-g5b-math-u07",
+      "unit": "表面積",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "長方體的表面積"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5b-math",
+      "unitId": "kx115-g5b-math-u08",
+      "unit": "比率與百分率",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "認識百分率",
+        "小數、分數與百分率的互換"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5b-math",
+      "unitId": "kx115-g5b-math-u09",
+      "unit": "時間的乘除",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "時間的乘法",
+        "時間的除法"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5b-math",
+      "unitId": "kx115-g5b-math-u10",
+      "unit": "生活中的大單位",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "公噸和公斤"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5a-sci",
+      "unitId": "kx115-g5a-sci-u01",
+      "unit": "動物世界",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "動物如何求生存",
+        "動物具有社會行為嗎",
+        "動物如何延續生命"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5a-sci",
+      "unitId": "kx115-g5a-sci-u02",
+      "unit": "探索聲光世界",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "樂音與噪音有什麼不同",
+        "樂器如何發出不同的聲音",
+        "光有什麼特性與現象"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5a-sci",
+      "unitId": "kx115-g5a-sci-u03",
+      "unit": "神祕的天空",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "太陽系有哪些成員",
+        "四季的星空有什麼不一樣"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5a-sci",
+      "unitId": "kx115-g5a-sci-u04",
+      "unit": "燃燒與生鏽",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "空氣與燃燒有什麼關係",
+        "燃燒的條件與如何滅火",
+        "為何會生鏽與如何防鏽"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5b-sci",
+      "unitId": "kx115-g5b-sci-u01",
+      "unit": "力與運動",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "力有哪些種類",
+        "力對物體運動狀態有何影響"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5b-sci",
+      "unitId": "kx115-g5b-sci-u02",
+      "unit": "大地的奧祕",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "地層裡有什麼",
+        "大地如何變動",
+        "大地變動有什麼影響"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5b-sci",
+      "unitId": "kx115-g5b-sci-u03",
+      "unit": "植物世界面面觀",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "植物如何製造養分",
+        "植物有哪些繁殖方式",
+        "植物有哪些妙招"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5b-sci",
+      "unitId": "kx115-g5b-sci-u04",
+      "unit": "熱的作用與傳播",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "溫度改變對物質的體積有何影響",
+        "熱是如何傳播",
+        "如何保溫與散熱"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5a-soc",
+      "unitId": "kx115-g5a-soc-u01",
+      "unit": "臺灣我的家",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "臺灣的地理位置與文化發展有何關係？",
+        "社會規範如何影響人們的行為？",
+        "為什麼法律與我們的生活有關係？"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5a-soc",
+      "unitId": "kx115-g5a-soc-u02",
+      "unit": "臺灣的自然環境與生活",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "地形如何影響我們的生活？",
+        "氣候如何影響我們的生活？"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5a-soc",
+      "unitId": "kx115-g5a-soc-u03",
+      "unit": "尋根探源話臺灣",
+      "verifiedVideos": 1,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "史前人類如何利用環境與資源來生活？"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5a-soc",
+      "unitId": "kx115-g5a-soc-u04",
+      "unit": "大航海時代的臺灣",
+      "verifiedVideos": 1,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "大航海時代有哪些人經營臺灣？",
+        "大航海時代對臺灣帶來什麼影響？"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5b-soc",
+      "unitId": "kx115-g5b-soc-u01",
+      "unit": "我們的經濟活動",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "生產活動如何影響人們的生活？",
+        "消費與理財如何影響人們的生活？"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5b-soc",
+      "unitId": "kx115-g5b-soc-u02",
+      "unit": "清帝國時期臺灣的發展與改變",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "移民的開墾如何改變臺灣社會？",
+        "開港通商如何影響經濟與文化？",
+        "開港後清帝國的統治措施有什麼變化？"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5b-soc",
+      "unitId": "kx115-g5b-soc-u03",
+      "unit": "日治時期人民與政府的關係",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "日本帝國如何統治臺灣？",
+        "殖民統治下臺灣人如何爭取權利？"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g5b-soc",
+      "unitId": "kx115-g5b-soc-u04",
+      "unit": "日治時期的社會變遷",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "日治時期的建設帶來什麼影響？",
+        "日治時期的教育有何改變與影響？",
+        "日治時期的社會文化有何改變與影響？"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6a-math",
+      "unitId": "kx115-g6a-math-u01",
+      "unit": "最大公因數與最小公倍數",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "質因數和質因數分解",
+        "最大公因數"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6a-math",
+      "unitId": "kx115-g6a-math-u02",
+      "unit": "分數除法",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "同分母分數的除法",
+        "異分母分數的除法",
+        "分數除法的應用"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6a-math",
+      "unitId": "kx115-g6a-math-u03",
+      "unit": "數量關係",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "和差積商不變"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6a-math",
+      "unitId": "kx115-g6a-math-u04",
+      "unit": "小數除法",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "小數÷小數",
+        "小數除法的應用"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6a-math",
+      "unitId": "kx115-g6a-math-u05",
+      "unit": "比與比值",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "相等的比"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6a-math",
+      "unitId": "kx115-g6a-math-u06",
+      "unit": "圓周長與扇形周長",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "圓周長"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6a-math",
+      "unitId": "kx115-g6a-math-u07",
+      "unit": "圓面積與扇形面積",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": []
+    },
+    {
+      "course": "115:kangxuan:g6a-math",
+      "unitId": "kx115-g6a-math-u08",
+      "unit": "認識速率",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "距離、時間和速率的關係"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6a-math",
+      "unitId": "kx115-g6a-math-u09",
+      "unit": "放大圖、縮圖與比例尺",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "繪製放大圖和縮圖"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6b-math",
+      "unitId": "kx115-g6b-math-u01",
+      "unit": "小數與分數的計算",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "分數四則計算",
+        "小數與分數的混合計算"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6b-math",
+      "unitId": "kx115-g6b-math-u02",
+      "unit": "速率的應用",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "相離和相遇問題",
+        "追趕問題"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6b-math",
+      "unitId": "kx115-g6b-math-u03",
+      "unit": "柱體體積與表面積",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "複合形體的體積"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6b-math",
+      "unitId": "kx115-g6b-math-u04",
+      "unit": "基準量與比較量",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "基準量與比較量的應用(兩量之和)"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6b-math",
+      "unitId": "kx115-g6b-math-u05",
+      "unit": "怎樣解題",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "年齡問題",
+        "雞兔問題",
+        "組合問題"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6b-math",
+      "unitId": "kx115-g6b-math-u06",
+      "unit": "圓形圖",
+      "verifiedVideos": 2,
+      "verifiedChannels": 1,
+      "additionalChannelsNeeded": 1,
+      "subsectionsWithoutVideos": [
+        "圓形圖",
+        "圓形百分圖和圓形圖的應用"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6a-sci",
+      "unitId": "kx115-g6a-sci-u01",
+      "unit": "探索天氣的變化",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "什麼是天氣變化的主角",
+        "如何預測天氣變化",
+        "氣候正在改變嗎"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6a-sci",
+      "unitId": "kx115-g6a-sci-u02",
+      "unit": "水溶液",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "物質溶解後消失了嗎",
+        "水溶液可以導電嗎",
+        "水溶液的酸鹼性可以改變嗎"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6a-sci",
+      "unitId": "kx115-g6a-sci-u03",
+      "unit": "動物大解密",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "動物如何運動",
+        "動物如何呼吸",
+        "動物與我們生活有關嗎"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6a-sci",
+      "unitId": "kx115-g6a-sci-u04",
+      "unit": "電磁作用",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "指北針為何能辨認方位",
+        "電磁鐵是什麼",
+        "電磁作用對生活有什麼影響"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6b-sci",
+      "unitId": "kx115-g6b-sci-u01",
+      "unit": "簡單機械",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "如何運用槓桿原理",
+        "輪軸與滑輪如何便利生活",
+        "還有哪些傳送動力的機械"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6b-sci",
+      "unitId": "kx115-g6b-sci-u02",
+      "unit": "能量與生活",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "能量如何互相轉換",
+        "生活中如何利用能源"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6b-sci",
+      "unitId": "kx115-g6b-sci-u03",
+      "unit": "地球的生態",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "生物彼此間有什麼關係",
+        "不同生態系中的生物有什麼不同",
+        "如何維護生物多樣性"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6a-soc",
+      "unitId": "kx115-g6a-soc-u01",
+      "unit": "民主政治的發展",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "臺灣人民爭取民主自由的歷程為何？",
+        "臺灣人民有哪些權利和義務？",
+        "民主國家政府與人民的關係為何？"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6a-soc",
+      "unitId": "kx115-g6a-soc-u02",
+      "unit": "社會變遷下的個人發展與族群文化",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "個人發展如何受到社會變遷的影響？",
+        "族群交流如何影響臺灣社會？"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6a-soc",
+      "unitId": "kx115-g6a-soc-u03",
+      "unit": "戰後經濟發展、轉型與生活",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "戰後經濟發展如何影響人們生活？",
+        "臺灣如何邁向科技島？"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6a-soc",
+      "unitId": "kx115-g6a-soc-u04",
+      "unit": "臺灣的城鄉與區域發展",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "臺灣的工業化與都市化如何發展？",
+        "生活圈如何形成與發展？",
+        "區域如何畫分與調整？"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6b-soc",
+      "unitId": "kx115-g6b-soc-u01",
+      "unit": "世界多元文化與科技發展對臺灣的影響",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "世界多元文化在臺灣如何展現？",
+        "能源科技的發展如何影響臺灣？",
+        "生物、資訊科技的發展如何影響臺灣？"
+      ]
+    },
+    {
+      "course": "115:kangxuan:g6b-soc",
+      "unitId": "kx115-g6b-soc-u02",
+      "unit": "臺灣走向世界",
+      "verifiedVideos": 0,
+      "verifiedChannels": 0,
+      "additionalChannelsNeeded": 2,
+      "subsectionsWithoutVideos": [
+        "為什麼臺灣要參與國際事務？",
+        "為什麼我們要關心人權議題？",
+        "為什麼我們要關心環境議題？"
+      ]
+    }
+  ]
+}

@@ -8,6 +8,7 @@ const baseURL = process.env.BASE_URL || 'http://localhost:3000/';
 const output = path.resolve(process.env.REPORT_DIR || 'test-results');
 const executablePath = process.env.BROWSER_PATH || (fs.existsSync('/usr/bin/chromium') ? '/usr/bin/chromium' : undefined);
 const data = JSON.parse(JSON.stringify(vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../curriculum-data.js'), 'utf8') + ';({CH,D,G,S})')));
+const editionData = JSON.parse(JSON.stringify(vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../edition-data.js'), 'utf8') + ';EDITION_DATA')));
 const K = 'yt108-progress-v1';
 fs.mkdirSync(output, { recursive: true });
 
@@ -219,7 +220,7 @@ fs.mkdirSync(output, { recursive: true });
         await page.locator('#expand-all').click();
         const dimensions = await page.evaluate(() => ({
           width: innerWidth, scroll: document.documentElement.scrollWidth,
-          smallFilters: [...document.querySelectorAll('.choice-grid button')].filter(el => el.getBoundingClientRect().height < 44).length,
+          smallFilters: [...document.querySelectorAll('.choice-grid button')].filter(el => el.getClientRects().length && el.getBoundingClientRect().height < 44).length,
           outside: [...document.querySelectorAll('.video, .unit, .progress-card, .filter-card, .channel-heading, .header-nav')].filter(el => {
             const rect = el.getBoundingClientRect();
             return rect.width && (rect.left < -1 || rect.right > innerWidth + 1);
@@ -231,7 +232,122 @@ fs.mkdirSync(output, { recursive: true });
       }
     });
 
-    await check('deliverable screenshots show real zero-progress default state', async page => {
+    await check('all twelve 115 Kangxuan categories render only the verified new curriculum and watch URLs', async page => {
+      let units = 0, videos = 0;
+      assert.equal(await page.locator('#edition-filters').isVisible(), false);
+      for (const grade of ['5', '6']) {
+        await page.locator(`#g [data-value="${grade}"]`).click();
+        await page.locator('#e [data-value="115"]').click();
+        await page.locator('#p [data-value="kangxuan"]').click();
+        for (const subject of ['math', 'sci', 'soc']) {
+          await page.locator(`#s [data-value="${subject}"]`).click();
+          for (const semester of ['a', 'b']) {
+            await page.locator(`#m [data-value="${semester}"]`).click();
+            const record = editionData.courses[`115:kangxuan:g${grade}${semester}-${subject}`];
+            assert.deepEqual(await page.locator('.unit-copy h3').allTextContents(), record.units.map(unit => unit.title));
+            const actual = await page.locator('.video a').evaluateAll(links => links.map(link => link.href).sort());
+            assert.deepEqual(actual, record.units.flatMap(unit => unit.videos.map(video => video.url)).sort());
+            assert.equal(await page.locator('#watched-count').textContent(), '0');
+            assert.match(await page.locator('#progress-scope').textContent(), /115 康軒/);
+            assert.match(await page.locator('#edition-notice').textContent(), /115 學年度/);
+            units += record.units.length; videos += actual.length;
+          }
+        }
+      }
+      assert.equal(units, 64);
+      assert.ok(videos > 0);
+    });
+
+    await check('new publisher ledgers, legacy marks and selected edition survive switching and reload independently', async page => {
+      const legacy = { 'v:D79oV6kJLIs': true, 'u:g5a-math:0': true, 'v:nzvsbWZLddc': true, custom: 'preserve' };
+      await page.evaluate(({ K, legacy }) => {
+        localStorage.setItem(K, JSON.stringify(legacy));
+        localStorage.setItem(K + '-view', JSON.stringify({ g: '5', s: 'math', m: 'a' }));
+        localStorage.setItem('yt108-progress-v2:115:hanlin', JSON.stringify({ 'v:nzvsbWZLddc': false }));
+      }, { K, legacy });
+      await page.reload();
+      assert.equal(await page.locator('[data-k="v:D79oV6kJLIs"]').isChecked(), true);
+      await page.locator('#e [data-value="115"]').click();
+      assert.equal(await page.locator('[data-k="v:nzvsbWZLddc"]').isChecked(), false);
+      const firstUnit = page.locator('.unit-completion input').first();
+      assert.equal(await firstUnit.isChecked(), false);
+      await page.locator('[data-k="v:nzvsbWZLddc"]').check();
+      await firstUnit.check();
+      assert.equal(await page.locator('#watched-count').textContent(), '1');
+      assert.equal(await page.locator('#completed-count').textContent(), '1');
+      await page.locator('#p [data-value="hanlin"]').click();
+      assert.equal(await page.locator('#watched-count').textContent(), '0');
+      await page.locator('#p [data-value="nanyi"]').click();
+      assert.equal(await page.locator('#completed-count').textContent(), '0');
+      await page.locator('#p [data-value="kangxuan"]').click();
+      assert.equal(await page.locator('#watched-count').textContent(), '1');
+      assert.equal(await page.locator('#completed-count').textContent(), '1');
+      await page.reload();
+      assert.equal(await page.locator('#e [aria-pressed="true"]').getAttribute('data-value'), '115');
+      assert.equal(await page.locator('#watched-count').textContent(), '1');
+      const saved = await page.evaluate(K => ({ legacy: JSON.parse(localStorage.getItem(K)), hanlin: JSON.parse(localStorage.getItem('yt108-progress-v2:115:hanlin')) }), K);
+      assert.deepEqual(saved.legacy, legacy);
+      assert.equal(saved.hanlin['v:nzvsbWZLddc'], false);
+      await page.locator('#e [data-value="legacy"]').click();
+      assert.equal(await page.locator('[data-k="v:D79oV6kJLIs"]').isChecked(), true);
+      assert.equal(await page.locator('[data-k="u:g5a-math:0"]').isChecked(), true);
+    });
+
+    await check('new edition progress synchronizes across tabs without touching the legacy ledger', async (page, context) => {
+      await page.locator('#g [data-value="5"]').click();
+      await page.locator('#e [data-value="115"]').click();
+      const second = await context.newPage();
+      await second.goto(baseURL);
+      await page.locator('.video input').first().check();
+      await second.waitForFunction(() => document.getElementById('watched-count').textContent === '1');
+      assert.equal(await second.locator('.video input').first().isChecked(), true);
+      assert.equal(await page.evaluate(K => localStorage.getItem(K), K), null);
+      await second.close();
+    });
+
+    await check('unpublished versions and unverified video gaps stay explicit with no invented progress', async page => {
+      await page.locator('#g [data-value="5"]').click();
+      await page.locator('#e [data-value="115"]').click();
+      for (const publisher of ['hanlin', 'nanyi']) {
+        await page.locator(`#p [data-value="${publisher}"]`).click();
+        assert.match(await page.locator('.catalog-empty').textContent(), /資料建置中/);
+        assert.equal(await page.locator('.video a').count(), 0);
+        assert.equal(await page.locator('#progress-percent').textContent(), '—');
+        assert.equal(await page.locator('#continue-learning').isDisabled(), true);
+      }
+      await page.locator('#p [data-value="kangxuan"]').click();
+      await page.locator('#s [data-value="soc"]').click();
+      await page.locator('#m [data-value="b"]').click();
+      assert.equal(await page.locator('.unit').count(), 4);
+      assert.equal(await page.locator('.video a').count(), 0);
+      assert.equal(await page.locator('#progress-percent').textContent(), '—');
+      assert.equal(await page.locator('#course-progress').getAttribute('aria-valuenow'), null);
+      assert.match(await page.locator('.unit-state').first().textContent(), /資料建置中/);
+      const references = page.locator('.unit-references').first();
+      await references.locator('summary').click();
+      assert.ok(await references.locator('a').count() >= 2);
+      assert.match(await references.textContent(), /生產活動如何影響人們的生活/);
+    });
+
+    await check('primary publisher selectors and new curriculum cards fit all phone, tablet and desktop widths', async page => {
+      await page.locator('#g [data-value="5"]').click();
+      await page.locator('#e [data-value="115"]').click();
+      await page.locator('#s [data-value="sci"]').click();
+      await page.locator('#expand-all').click();
+      for (const width of [320, 375, 390, 430, 768, 820, 1024, 1440]) {
+        await page.setViewportSize({ width, height: 1100 });
+        const result = await page.evaluate(() => ({
+          overflow: document.documentElement.scrollWidth > innerWidth,
+          small: [...document.querySelectorAll('.choice-grid button')].filter(element => element.getClientRects().length && element.getBoundingClientRect().height < 44).length
+        }));
+        assert.equal(result.overflow, false, `${width}px edition overflow`);
+        assert.equal(result.small, 0, `${width}px edition touch targets`);
+      }
+    });
+
+    await check('deliverable screenshots show the new Kangxuan catalog with real zero-progress state', async page => {
+      await page.locator('#g [data-value="5"]').click();
+      await page.locator('#e [data-value="115"]').click();
       await page.screenshot({ path: path.join(output, 'desktop.png'), fullPage: true });
       for (const [name, width, height] of [['iphone', 390, 844], ['ipad', 820, 1180]]) {
         await page.setViewportSize({ width, height });
