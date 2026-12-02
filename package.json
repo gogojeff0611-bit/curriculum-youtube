@@ -5,7 +5,7 @@
   "description": "A buildless curriculum and YouTube learning platform",
   "scripts": {
     "dev": "node scripts/serve.cjs",
-    "test": "node --test tests/data.test.cjs",
+    "test": "node --test tests/*.test.cjs",
     "test:browser": "node tests/browser.cjs"
   },
   "devDependencies": {
