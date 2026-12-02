@@ -1,0 +1,43 @@
+{
+  "reviewedAt": "2026-12-02",
+  "counts": {
+    "total": 13,
+    "grade5": 7,
+    "grade6": 6,
+    "academicYear115": 1,
+    "math": 5,
+    "social": 8,
+    "science": 0,
+    "sourcePDFs": 26,
+    "paperAndAnswerPages": 60
+  },
+  "criteria": [
+    "試題與解答皆匿名下載成功且為實際PDF",
+    "與交接檔雜湊一致",
+    "官方年度及年級版本證據",
+    "逐頁確認題幹、題號及解答配對",
+    "排除本次發現的題目、錯答與漏答問題",
+    "不混入候選、未知版本及已知問題試卷"
+  ],
+  "limits": [
+    "所有答案未逐題獨立複解；通過本次檢查不等同出版社認證。",
+    "無全卷逐題解析，也尚無可供自動批改的結構化題目。",
+    "保留原始113、114、115學年度，未將舊卷改標115。",
+    "尚未完成115學年度逐單元內容對照。"
+  ],
+  "recordIds": [
+    "hses-114-g5a-math-assessment2",
+    "hses-114-g5b-math-assessment1",
+    "hses-113-g5a-social-assessment1",
+    "hses-113-g5a-social-assessment2",
+    "hses-113-g5b-social-assessment1",
+    "hses-113-g5b-social-assessment2",
+    "myps-115-g5a-math-assessment1",
+    "hses-113-g6a-math-assessment2",
+    "hses-113-g6b-math-assessment2",
+    "hses-114-g6a-social-assessment1",
+    "hses-114-g6a-social-assessment2",
+    "hses-114-g6b-social-assessment1",
+    "hses-114-g6b-social-assessment2"
+  ]
+}

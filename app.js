@@ -162,6 +162,8 @@
     const course = currentCourse();
     $('course-title').textContent = `${grade[1]}${S[st.s]}`;
     $('sum').textContent = `${st.m === 'a' ? '上' : '下'}學期・${course.u.length} 個單元・${course.c.length} 個頻道・${Object.values(course.v).flat().length} 支影片`;
+    const examSubject = ({ bio: 'sci', chem: 'sci', geo: 'sci', geog: 'geo' })[st.s] || st.s;
+    $('exam-link').href = 'exams.html?' + new URLSearchParams({ g: st.g, s: examSubject, m: st.m, p: isEdition() ? editionChoice.publisher : 'all', y: isEdition() ? editionChoice.year : 'all' });
     $('edition-notice').hidden = !isEdition();
     if (isEdition()) {
       const ready = course.units.filter(unit => unit.videos.length).length;

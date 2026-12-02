@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FAF6F0">
+  <title>考試題庫｜108 課綱 × YouTube</title>
+  <meta name="description" content="依年級、出版社、科目、學期與原始學年度找考古題。開啟學校原卷練習，完成後查看相符的校方解答。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=exams1">
+  <link rel="stylesheet" href="exams.css">
+  <script src="exam-bank-data.js" defer></script>
+  <script src="exam-bank-core.js" defer></script>
+  <script src="exams.js" defer></script>
+</head>
+<body id="top" class="exam-page">
+  <a class="skip-link" href="#exam-results">跳到題庫清單</a>
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9 1V5c-3-1-6-1-9 1Zm0 0v14"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v16h16M8 15v-4m5 4V7m5 8v-6"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Zm0 0v6h6M8 13h8m-8 4h6"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="m15 4 5 5M4 20l5-1L21 7l-5-5L4 14Zm0 0 5-1-5-5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m7 12 3 3 7-7"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6-9 9M9 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></symbol>
+  </svg>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="108 課綱 × YouTube 首頁"><span class="brand-mark"><svg class="icon"><use href="#i-book"/></svg></span><span>108 課綱 <span class="brand-times">×</span> YouTube<small>一起，把學習變簡單</small></span></a>
+      <nav class="header-nav" aria-label="主要導覽">
+        <a class="nav-course" href="index.html#learning">探索課程</a>
+        <a class="nav-exams" href="exams.html" aria-current="page"><svg class="icon"><use href="#i-file"/></svg>考試題庫</a>
+        <a href="index.html#progress"><svg class="icon"><use href="#i-chart"/></svg>學習進度</a>
+      </nav>
+    </div>
+  </header>
+  <main class="page-shell exam-shell">
+    <section class="exam-hero" aria-labelledby="exam-title">
+      <div><span class="exam-eyebrow">練習與歷屆試題</span><h1 id="exam-title"><span>學會之後，</span><span>練習一下。</span></h1><p>找適合課本版本的試卷，照自己的步調練習。</p><div class="exam-hero-tags"><span>原卷與校方解答</span><span id="catalog-size">資料載入中</span></div></div>
+      <svg class="exam-hero-art" viewBox="0 0 220 160" fill="none" aria-hidden="true"><path d="M22 45c25-9 50-4 72 12v79c-23-16-47-20-72-12V45Zm72 12c25-17 49-21 73-12v79c-24-9-49-4-73 12V57Z" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><path d="m39 65 37 12m-37 6 37 12m-37 6 27 9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><rect x="137" y="17" width="64" height="98" rx="8" fill="#FFFCF8" stroke="currentColor" stroke-width="4" transform="rotate(9 137 17)"/><path d="m151 43 5 5 9-9m7 8 13 2m-36 18 5 5 9-9m7 8 13 2m-36 18 5 5 9-9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+    </section>
+
+    <section class="exam-filters" aria-label="題庫篩選">
+      <div class="exam-filter" role="group" aria-labelledby="label-grade"><h2 id="label-grade">年級</h2><div id="exam-g" class="exam-choices"></div></div>
+      <div class="exam-filter" role="group" aria-labelledby="label-publisher"><h2 id="label-publisher">出版社</h2><div id="exam-p" class="exam-choices"></div></div>
+      <div class="exam-filter" role="group" aria-labelledby="label-subject"><h2 id="label-subject">科目</h2><div id="exam-s" class="exam-choices"></div></div>
+      <div class="exam-filter" role="group" aria-labelledby="label-semester"><h2 id="label-semester">學期</h2><div id="exam-m" class="exam-choices"></div></div>
+      <div class="exam-filter"><label for="exam-year">原卷學年</label><select id="exam-year" aria-label="試卷原始學年度"></select></div>
+      <div class="exam-filter" role="group" aria-labelledby="label-type"><h2 id="label-type">考試類型</h2><div id="exam-t" class="exam-choices"></div></div>
+      <div class="exam-filter-foot"><p>考古題保留原年份，請依老師公布的考試範圍選用。</p><button type="button" id="exam-reset">清除篩選</button></div>
+    </section>
+
+    <ol class="exam-steps" aria-label="練習步驟">
+      <li><svg class="icon"><use href="#i-file"/></svg><span>選擇試卷</span></li><li><svg class="icon"><use href="#i-pen"/></svg><span>開卷練習</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>完成後看解答</span></li>
+    </ol>
+    <section id="exam-results" tabindex="-1" aria-labelledby="exam-results-title">
+      <div class="exam-results-heading"><div><span class="exam-eyebrow">一次練習，多一點熟悉</span><h2 id="exam-results-title">考試題庫</h2><p id="exam-count" role="status" aria-live="polite">正在整理題庫清單…</p></div><span class="exam-count-icon" aria-hidden="true"><svg class="icon"><use href="#i-book"/></svg></span></div>
+      <p id="exam-storage-warning" class="storage-warning" role="status" hidden>目前無法儲存練習紀錄，完成狀態僅保留在本次頁面。</p>
+      <div id="exam-list" class="exam-list"></div>
+      <div id="exam-empty" class="exam-empty" hidden><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><h3>符合條件的試卷整理中</h3><p>試題、版本與解答完成核對後，會在這裡更新。<br>也可以清除篩選，查看目前已上架的試卷。</p></div>
+    </section>
+    <aside class="exam-save-note"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><p>練習完成後，自行點選「完成練習」查看解答。紀錄只存在目前瀏覽器，不跨裝置同步；分享網址不會分享紀錄。</p></aside>
+    <noscript><p class="noscript-note">請啟用 JavaScript，以篩選題庫與使用完成後查看解答功能。</p></noscript>
+  </main>
+  <footer class="site-footer"><div class="footer-top"><a class="footer-brand" href="index.html"><svg class="icon"><use href="#i-book"/></svg>108 課綱 × YouTube</a><span>每一次練習，都有自己的收穫。</span><a class="back-top" href="#top">回到頂端</a></div>
+    <details class="source-notes"><summary>題庫與解答來源說明</summary><ul><li>本批13份康軒版試卷來自學校公開原始檔，附相符的校方解答；來源與版本表列於各試卷卡片。</li><li>保留原始113、114、115學年度，不將舊卷改標為115。115課程的逐單元對照仍待補齊，請依原卷內容與老師指定範圍練習。</li><li>查證日期：2026/12/02。已重新下載、核對版本與題答配對，並排除本次發現的明確錯漏；未對所有答案逐題獨立複解。校方解答不等同出版社認證。</li><li>部分數學題目附列式或做法，不是全卷逐題解析。此區提供原卷練習與參考解答，沒有自動批改或評分。</li><li>PDF可能為掃描檔或側向頁面，可使用閱讀器放大或旋轉檢視。試題與解答皆連至學校原始網站。</li></ul></details>
+  </footer>
+</body>
+</html>

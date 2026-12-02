@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "node scripts/serve.cjs",
     "test": "node --test tests/*.test.cjs",
-    "test:browser": "node tests/browser.cjs"
+    "test:browser": "node tests/browser.cjs && node tests/exams-browser.cjs"
   },
   "devDependencies": {
     "playwright": "1.62.1"
