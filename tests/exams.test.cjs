@@ -10,6 +10,7 @@ const { data, bank } = vm.runInNewContext(source + '\n' + core + ';({data:EXAM_B
 const research = JSON.parse(fs.readFileSync(path.join(root, 'research/exam-bank/usable-catalog.json'), 'utf8'));
 const verification = JSON.parse(fs.readFileSync(path.join(root, 'research/exam-bank/verification.json'), 'utf8'));
 const original = JSON.parse(fs.readFileSync(path.join(root, 'tests/exam-bank-original-records.json'), 'utf8'));
+const previous = JSON.parse(fs.readFileSync(path.join(root, 'tests/exam-bank-pre-batches6-8-records.json'), 'utf8'));
 const receipts = new Map(JSON.parse(fs.readFileSync(path.join(root, 'research/exam-bank/audit-receipts.json'), 'utf8')).results.map(r => [r.url, r]));
 
 test('only approved papers and their actual matching original-file receipts are published', () => {
@@ -20,8 +21,10 @@ test('only approved papers and their actual matching original-file receipts are 
   const excluded = new Set(verification.excludedSourceRecordIds);
   for (const record of data.records) {
     assert.equal(record.reviewStatus, 'usable-source-paper-and-key');
-    assert.equal(excluded.has(record.sourceRecordId), false);
-    assert.match(record.sourceRecordId, /^B[1-5]-V\d+$/);
+    for (const id of record.sourceRecordIds || [record.sourceRecordId]) {
+      assert.equal(excluded.has(id), false);
+      assert.match(id, /^B[1-8]-V\d+$/);
+    }
     for (const [url, hash, format] of [[record.paperURL, record.paperSHA256, record.paperFormat], [record.answerURL, record.answerSHA256, record.answerFormat]]) {
       const receipt = receipts.get(url);
       assert.equal(receipt?.httpStatus, 200);
@@ -56,7 +59,7 @@ test('archive members and merged social papers identify real distinct question f
       assert.equal(member?.kind, 'pdf');
       assert.ok(r[role + 'LocationNote']);
     }
-    if (r.sourceRecordIds) assert.ok(r.subject === 'social' && r.includedSubjects.length === 3);
+    if (r.sourceRecordIds) assert.ok(r.subject === 'social' && [2, 3].includes(r.includedSubjects.length));
   }
 });
 
@@ -64,7 +67,7 @@ test('all original records, URLs, years and stable progress IDs survive the appe
   for (const record of original.records) assert.deepEqual(JSON.parse(JSON.stringify(data.records.find(r => r.id === record.id))), record);
   assert.equal(data.records.filter(r => bank.matches(r, { g: '5', p: 'hanlin', s: 'sci', y: '113' })).length, 3);
   assert.equal(data.records.filter(r => bank.matches(r, { g: '5', p: 'nanyi', s: 'sci', y: '114' })).length, 1);
-  for (const g of ['7', '9']) assert.equal(data.records.filter(r => bank.matches(r, { g })).length, 0);
+  for (const g of ['7', '9']) assert.ok(data.records.filter(r => bank.matches(r, { g })).length > 0);
   assert.equal(data.records.filter(r => bank.matches(r, { g: '5', s: 'math', m: 'a', y: '115' })).length, 1);
   assert.ok(data.records.every(r => r.curriculumUnitIds.length === 0));
 });
@@ -91,7 +94,7 @@ test('three-assessment schools keep the second exam separate from the final and 
 });
 
 test('Chinese papers retain their verified years and publishers while known mismatched or incomplete files are excluded', () => {
-  const papers = Array.from(data.records).filter(r => bank.matches(r, { s: 'chi' }));
+  const papers = Array.from(data.records).filter(r => r.grade <= 6 && bank.matches(r, { s: 'chi' }));
   assert.equal(papers.length, 11);
   assert.ok(papers.every(r => r.subject === 'chinese' && [113, 114].includes(r.sourceAcademicYear)));
   assert.deepEqual(papers.filter(r => r.publisher === 'hanlin').map(r => r.sourceRecordId), ['B5-V02', 'B5-V04', 'B5-V06', 'B5-V08', 'B5-V09', 'B5-V13', 'B5-V15']);
@@ -99,6 +102,45 @@ test('Chinese papers retain their verified years and publishers while known mism
   assert.equal(data.records.filter(r => bank.matches(r, { g: '5', s: 'chi', y: '115' })).length, 0);
   assert.equal(bank.period(data.records.find(r => r.sourceRecordId === 'B4-V01')), 'second');
   assert.equal(bank.period(data.records.find(r => r.sourceRecordId === 'B4-V02')), 'final');
+});
+
+test('every previously deployed paper and progress identity remains unchanged after batches six to eight', () => {
+  assert.equal(previous.records.length, 74);
+  for (const record of previous.records) {
+    const current = data.records.find(r => r.id === record.id);
+    assert.deepEqual(JSON.parse(JSON.stringify(current)), record);
+    assert.equal(bank.progressKey(current), bank.progressKey(record));
+  }
+  for (const batch of [6, 7, 8]) {
+    const review = JSON.parse(fs.readFileSync(path.join(root, `research/exam-bank/batch${batch}-review.json`), 'utf8'));
+    assert.equal(review.acceptedSourceRecords + review.heldSourceRecords, review.inputRecords);
+    assert.equal(review.acceptedSourceRecords - review.mergedDuplicateEntries, review.acceptedPapers);
+    const published = Array.from(data.records).flatMap(r => Array.from(r.sourceRecordIds || [r.sourceRecordId]));
+    for (const id of review.acceptedSourceRecordIds) assert.ok(published.includes(id), id);
+    for (const id of review.heldSourceRecordIds) assert.ok(!published.includes(id), id);
+  }
+});
+
+test('real junior-high combined subjects, partial public papers and original office files remain accurately described', () => {
+  const both = data.records.find(r => r.sourceRecordId === 'B8-V013');
+  assert.equal(bank.matches(both, { g: '9', s: 'geo' }), true);
+  assert.equal(bank.matches(both, { g: '9', s: 'his' }), true);
+  assert.equal(bank.matches(both, { s: 'civ' }), false);
+  assert.equal(bank.matches(both, { s: 'soc' }), true);
+  for (const format of ['DOC', 'DOCX', 'XLSX', 'ZIP']) {
+    assert.ok(data.records.some(r => r.paperFormat === format || r.answerFormat === format), format);
+  }
+  const worksheet = data.records.find(r => r.sourceRecordId === 'B7-V011');
+  assert.equal(worksheet.additionalPaperFiles.length, 1);
+  assert.equal(worksheet.additionalAnswerFiles.length, 1);
+  assert.notEqual(worksheet.additionalPaperFiles[0].url, worksheet.additionalAnswerFiles[0].url);
+  for (const r of data.records.filter(r => r.publishedPaperPoints === 94)) {
+    assert.match(r.paperLocationNote, /94分.*6分.*未收錄/);
+    assert.equal(r.hasFullExplanation, false);
+  }
+  assert.equal(bank.period(data.records.find(r => r.sourceRecordId === 'B8-V007')), 'final');
+  assert.equal(data.records.find(r => r.sourceRecordId === 'B8-V025').assessmentsPerSemester, null);
+  assert.equal(bank.period(data.records.find(r => r.sourceRecordId === 'B8-V025')), 'midterm');
 });
 
 test('exam storage is isolated and completion requires a genuine opened-paper mark', () => {

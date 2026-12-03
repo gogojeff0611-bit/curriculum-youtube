@@ -1,0 +1,40 @@
+{
+  "batch": 6,
+  "checkedAt": "2026-12-03",
+  "inputRecords": 18,
+  "acceptedSourceRecordIds": [
+    "B6-V01",
+    "B6-V02",
+    "B6-V03",
+    "B6-V04",
+    "B6-V06",
+    "B6-V09",
+    "B6-V13",
+    "B6-V14",
+    "B6-V15",
+    "B6-V16",
+    "B6-V17",
+    "B6-V18",
+    "B6-V19",
+    "B6-V20",
+    "B6-V21"
+  ],
+  "heldSourceRecordIds": [
+    "B6-V05",
+    "B6-V07",
+    "B6-V08"
+  ],
+  "issues": {
+    "B6-V05": "國文單選第26題原答案為送分，暫緩。",
+    "B6-V07": "單選第22題原答案BD，且36分非選題未提供空白題卷，暫緩。",
+    "B6-V08": "國文單選第17題原答案ABC，暫緩。"
+  },
+  "limits": [
+    "不是出版社認證；未逐題獨立複解所有答案。",
+    "不推定115單元對應，不重製校方試卷。"
+  ],
+  "acceptedSourceRecords": 15,
+  "acceptedPapers": 15,
+  "heldSourceRecords": 3,
+  "mergedDuplicateEntries": 0
+}
